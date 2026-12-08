@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URFFL Live Playoffs</title>
+    <style>
+        :root {
+            --bg-dark: #111214;
+            --card-bg: #1c1e22;
+            --row-alt: #16181b;
+            --border: #2c2f36;
+            --accent-orange: #ff5722;
+            --accent-gold: #ffc107;
+            --win-green: #2ecc71;
+            --text-main: #f1f3f5;
+            --text-muted: #8b929e;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 4px 12px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 12px;
+        }
+
+        .top-bar h1 {
+            font-size: 1rem;
+            margin: 0;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .back-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.85rem;
+        }
+
+        /* Matchup Switcher Pills */
+        .matchup-pills {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .pill {
+            flex: 0 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 8px 14px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s;
+        }
+
+        .pill.active {
+            border-color: var(--accent-gold);
+            color: var(--text-main);
+            background: #252830;
+        }
+
+        .pill-score {
+            font-weight: 700;
+            color: var(--text-main);
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Scoreboard Header */
+        .scoreboard {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 16px 12px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .teams-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .team-box {
+            flex: 1;
+        }
+
+        .team-box.right {
+            text-align: right;
+        }
+
+        .team-name {
+            font-size: 0.95rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .team-div {
+            font-size: 0.7rem;
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .big-score {
+            font-size: 1.9rem;
+            font-weight: 800;
+            margin-top: 6px;
+            letter-spacing: -0.5px;
+        }
+
+        .proj-total {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* Comparison Bar */
+        .bar-wrap {
+            margin-top: 14px;
+        }
+
+        .bar-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+        }
+
+        .bar-track {
+            height: 7px;
+            background: #333842;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+        }
+
+        .bar-left {
+            background: var(--win-green);
+            height: 100%;
+            transition: width 0.4s ease;
+        }
+
+        .bar-right {
+            background: var(--accent-orange);
+            height: 100%;
+            transition: width 0.4s ease;
+        }
+
+        /* Lineup Table */
+        .section-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            margin: 14px 4px 6px;
+        }
+
+        .lineup-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        .player-row {
+            display: grid;
+            grid-template-columns: 1fr 44px 1fr;
+            align-items: center;
+            padding: 10px 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .player-row:nth-child(even) {
+            background: var(--row-alt);
+        }
+
+        .player-row:last-child {
+            border-bottom: none;
+        }
+
+        .p-side {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            min-width: 0;
+        }
+
+        .p-side.right {
+            flex-direction: row-reverse;
+            text-align: right;
+        }
+
+        .p-info {
+            min-width: 0;
+        }
+
+        .p-name {
+            font-size: 0.84rem;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .p-meta {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+
+        .p-scores {
+            text-align: right;
+            flex-shrink: 0;
+        }
+
+        .p-side.right .p-scores {
+            text-align: left;
+        }
+
+        .p-pts {
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+
+        .p-proj {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+
+        .pos-badge {
+            text-align: center;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            background: #111214;
+            padding: 4px 2px;
+            border-radius: 4px;
+            margin: 0 4px;
+        }
+
+        .footer-status {
+            text-align: center;
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            margin-top: 16px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <h1 id="page-title">URFFL Live Playoffs</h1>
+            <a href="index.html" class="back-link">&larr; Standings</a>
+        </div>
+
+        <div id="pills" class="matchup-pills"></div>
+        <div id="matchup-view">
+            <div class="scoreboard" style="text-align:center; color: var(--text-muted);">
+                Loading live scores...
+            </div>
+        </div>
+        <div id="updated-at" class="footer-status"></div>
+    </div>
+
+    <script>
+        let liveData = null;
+        let selectedIndex = 0;
+
+        async function loadScores() {
+            try {
+                // Cache-buster ensures browser always gets the freshest JSON
+                const res = await fetch(`live_scores.json?t=${Date.now()}`);
+                if (!res.ok) throw new Error("Waiting for first GitHub Action run...");
+                liveData = await res.json();
+
+                document.getElementById("page-title").textContent = `Week ${liveData.week} Playoffs`;
+                document.getElementById("updated-at").textContent = `Last synced: ${liveData.updated_utc} (auto-refreshes every 60s)`;
+
+                renderPills();
+                renderMatchup(selectedIndex);
+            } catch (err) {
+                document.getElementById("matchup-view").innerHTML = `
+                    <div class="scoreboard" style="text-align:center; color: var(--text-muted);">
+                        ${err.message}<br><small>Run the "Update Live Playoff Scores" GitHub Action to generate live_scores.json.</small>
+                    </div>`;
+            }
+        }
+
+        function renderPills() {
+            const container = document.getElementById("pills");
+            container.innerHTML = liveData.matchups.map((m, i) => `
+                <button class="pill ${i === selectedIndex ? 'active' : ''}" onclick="selectMatchup(${i})">
+                    ${m.id}: ${m.left.name.split(' ')[0]} vs ${m.right.name.split(' ')[0]}
+                    <span class="pill-score">${m.left.score.toFixed(1)} - ${m.right.score.toFixed(1)}</span>
+                </button>
+            `).join('');
+        }
+
+        function selectMatchup(idx) {
+            selectedIndex = idx;
+            renderPills();
+            renderMatchup(idx);
+        }
+
+        function buildRows(leftList, rightList) {
+            const maxLen = Math.max(leftList.length, rightList.length);
+            let html = '';
+            for (let i = 0; i < maxLen; i++) {
+                const l = leftList[i] || { name: '-', slot: '-', points: 0, projected: 0, pro_team: '' };
+                const r = rightList[i] || { name: '-', slot: '-', points: 0, projected: 0, pro_team: '' };
+                const slot = l.slot !== '-' ? l.slot : r.slot;
+
+                html += `
+                    <div class="player-row">
+                        <div class="p-side left">
+                            <div class="p-info">
+                                <div class="p-name">${l.name}</div>
+                                <div class="p-meta">${l.pro_team}</div>
+                            </div>
+                            <div class="p-scores">
+                                <div class="p-pts">${l.points.toFixed(2)}</div>
+                                <div class="p-proj">${l.projected.toFixed(2)}</div>
+                            </div>
+                        </div>
+                        <div class="pos-badge">${slot}</div>
+                        <div class="p-side right">
+                            <div class="p-info">
+                                <div class="p-name">${r.name}</div>
+                                <div class="p-meta">${r.pro_team}</div>
+                            </div>
+                            <div class="p-scores">
+                                <div class="p-pts">${r.points.toFixed(2)}</div>
+                                <div class="p-proj">${r.projected.toFixed(2)}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            return html;
+        }
+
+        function renderMatchup(idx) {
+            const m = liveData.matchups[idx];
+            const totalProj = (m.left.projected + m.right.projected) || 1;
+            const leftPct = Math.round((m.left.projected / totalProj) * 100);
+            const rightPct = 100 - leftPct;
+
+            document.getElementById("matchup-view").innerHTML = `
+                <div class="scoreboard">
+                    <div class="teams-row">
+                        <div class="team-box left">
+                            <div class="team-name">${m.left.name}</div>
+                            <div class="team-div">${m.left.division}</div>
+                            <div class="big-score">${m.left.score.toFixed(2)}</div>
+                            <div class="proj-total">Proj: ${m.left.projected.toFixed(2)}</div>
+                        </div>
+                        <div class="team-box right">
+                            <div class="team-name">${m.right.name}</div>
+                            <div class="team-div">${m.right.division}</div>
+                            <div class="big-score">${m.right.score.toFixed(2)}</div>
+                            <div class="proj-total">Proj: ${m.right.projected.toFixed(2)}</div>
+                        </div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-labels">
+                            <span>${leftPct}% Proj Share</span>
+                            <span>${rightPct}% Proj Share</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-left" style="width:${leftPct}%"></div>
+                            <div class="bar-right" style="width:${rightPct}%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-title">Starters (Actual / Projected)</div>
+                <div class="lineup-card">
+                    ${buildRows(m.left.starters, m.right.starters)}
+                </div>
+
+                <div class="section-title">Bench</div>
+                <div class="lineup-card">
+                    ${buildRows(m.left.bench, m.right.bench)}
+                </div>
+            `;
+        }
+
+        loadScores();
+        setInterval(loadScores, 60000);
+    </script>
+</body>
+</html>
