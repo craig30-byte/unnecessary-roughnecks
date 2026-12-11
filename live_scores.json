@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-11 05:26 UTC",
+  "updated_utc": "2026-12-11 15:57 UTC",
   "matchups": [
     {
       "id": "M1",
@@ -281,7 +281,7 @@
             "name": "Rhamondre Stevenson",
             "slot": "RB",
             "points": 7.5,
-            "projected": 16.49,
+            "projected": 16.51,
             "pro_team": "NE"
           },
           {
@@ -882,7 +882,7 @@
             "name": "Hunter Henry",
             "slot": "BE",
             "points": 7.3,
-            "projected": 7.06,
+            "projected": 7.08,
             "pro_team": "NE"
           },
           {
