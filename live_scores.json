@@ -1,13 +1,13 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-13 06:43 UTC",
+  "updated_utc": "2026-12-13 17:25 UTC",
   "matchups": [
     {
       "id": "M1",
       "left": {
         "name": "Dylan's Team",
         "score": 0.0,
-        "projected": 140.33,
+        "projected": 134.87,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -17,18 +17,18 @@
             "pro_team": "SF"
           },
           {
-            "name": "Jahmyr Gibbs",
+            "name": "Kyle Monangai",
             "slot": "RB",
             "points": 0,
-            "projected": 26.39,
-            "pro_team": "DET"
+            "projected": 17.5,
+            "pro_team": "CHI"
           },
           {
-            "name": "Dylan Sampson",
+            "name": "Sione Vaki",
             "slot": "RB",
             "points": 0,
-            "projected": 13.36,
-            "pro_team": "CLE"
+            "projected": 16.78,
+            "pro_team": "DET"
           },
           {
             "name": "DeVonta Smith",
@@ -38,11 +38,11 @@
             "pro_team": "PHI"
           },
           {
-            "name": "Carnell Tate",
+            "name": "Matthew Golden",
             "slot": "WR",
             "points": 0,
-            "projected": 15.1,
-            "pro_team": "TEN"
+            "projected": 16.66,
+            "pro_team": "GB"
           },
           {
             "name": "George Kittle",
@@ -52,11 +52,11 @@
             "pro_team": "SF"
           },
           {
-            "name": "Matthew Golden",
+            "name": "Carnell Tate",
             "slot": "FLX",
             "points": 0,
-            "projected": 16.66,
-            "pro_team": "GB"
+            "projected": 15.1,
+            "pro_team": "TEN"
           },
           {
             "name": "Jaguars D/ST",
@@ -75,6 +75,13 @@
         ],
         "bench": [
           {
+            "name": "Jahmyr Gibbs",
+            "slot": "BE",
+            "points": 0,
+            "projected": 0.0,
+            "pro_team": "DET"
+          },
+          {
             "name": "Drake London",
             "slot": "BE",
             "points": 0,
@@ -85,7 +92,7 @@
             "name": "Garrett Wilson",
             "slot": "BE",
             "points": 0,
-            "projected": 13.0,
+            "projected": 13.01,
             "pro_team": "NYJ"
           },
           {
@@ -110,25 +117,18 @@
             "pro_team": "KC"
           },
           {
-            "name": "Ollie Gordon II",
-            "slot": "BE",
-            "points": 0,
-            "projected": 0.0,
-            "pro_team": "MIA"
-          },
-          {
-            "name": "Quinshon Judkins",
-            "slot": "BE",
-            "points": 0,
-            "projected": 0.0,
-            "pro_team": "CLE"
-          },
-          {
             "name": "Davante Adams",
             "slot": "IR",
             "points": 0,
             "projected": 0.0,
             "pro_team": "LAR"
+          },
+          {
+            "name": "Dylan Sampson",
+            "slot": "BE",
+            "points": 0,
+            "projected": 13.36,
+            "pro_team": "CLE"
           }
         ],
         "division": "Permian"
@@ -136,7 +136,7 @@
       "right": {
         "name": "Andrea's Astounding Team",
         "score": 0.0,
-        "projected": 122.5,
+        "projected": 96.12,
         "starters": [
           {
             "name": "C.J. Stroud",
@@ -149,7 +149,7 @@
             "name": "Jahmyr Gibbs",
             "slot": "RB",
             "points": 0,
-            "projected": 26.39,
+            "projected": 0.0,
             "pro_team": "DET"
           },
           {
@@ -207,7 +207,7 @@
             "name": "Garrett Wilson",
             "slot": "BE",
             "points": 0,
-            "projected": 13.0,
+            "projected": 13.01,
             "pro_team": "NYJ"
           },
           {
@@ -228,7 +228,7 @@
             "name": "Braelon Allen",
             "slot": "BE",
             "points": 0,
-            "projected": 9.13,
+            "projected": 9.14,
             "pro_team": "NYJ"
           },
           {
@@ -268,13 +268,13 @@
       "left": {
         "name": "Ledger Legends",
         "score": 7.5,
-        "projected": 133.33,
+        "projected": 136.63,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
             "points": 0,
-            "projected": 20.72,
+            "projected": 22.13,
             "pro_team": "DET"
           },
           {
@@ -288,7 +288,7 @@
             "name": "Jonah Coleman",
             "slot": "RB",
             "points": 0,
-            "projected": 16.53,
+            "projected": 16.54,
             "pro_team": "DEN"
           },
           {
@@ -302,7 +302,7 @@
             "name": "Amon-Ra St. Brown",
             "slot": "WR",
             "points": 0,
-            "projected": 20.3,
+            "projected": 22.21,
             "pro_team": "DET"
           },
           {
@@ -323,7 +323,7 @@
             "name": "Broncos D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 5.74,
+            "projected": 5.73,
             "pro_team": "DEN"
           },
           {
@@ -353,7 +353,7 @@
             "name": "Emeka Egbuka",
             "slot": "BE",
             "points": 0,
-            "projected": 11.77,
+            "projected": 11.58,
             "pro_team": "TB"
           },
           {
@@ -390,13 +390,13 @@
       "right": {
         "name": "The Wildcatters",
         "score": 21.3,
-        "projected": 126.41,
+        "projected": 127.81,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
             "points": 0,
-            "projected": 20.72,
+            "projected": 22.13,
             "pro_team": "DET"
           },
           {
@@ -515,7 +515,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 0.0,
-        "projected": 133.19,
+        "projected": 133.48,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -535,14 +535,14 @@
             "name": "Chuba Hubbard",
             "slot": "RB",
             "points": 0,
-            "projected": 22.54,
+            "projected": 22.57,
             "pro_team": "CAR"
           },
           {
             "name": "Rome Odunze",
             "slot": "WR",
             "points": 0,
-            "projected": 12.86,
+            "projected": 13.07,
             "pro_team": "CHI"
           },
           {
@@ -563,7 +563,7 @@
             "name": "Bucky Irving",
             "slot": "FLX",
             "points": 0,
-            "projected": 20.24,
+            "projected": 20.28,
             "pro_team": "TB"
           },
           {
@@ -621,7 +621,7 @@
             "name": "Kyle Monangai",
             "slot": "BE",
             "points": 0,
-            "projected": 9.95,
+            "projected": 17.5,
             "pro_team": "CHI"
           },
           {
@@ -644,7 +644,7 @@
       "right": {
         "name": "Obi-Juan",
         "score": 0.0,
-        "projected": 123.03,
+        "projected": 121.27,
         "starters": [
           {
             "name": "Bryce Young",
@@ -661,24 +661,24 @@
             "pro_team": "ATL"
           },
           {
-            "name": "D'Andre Swift",
+            "name": "Omarion Hampton",
             "slot": "RB",
             "points": 0,
-            "projected": 15.25,
-            "pro_team": "CHI"
+            "projected": 15.88,
+            "pro_team": "LAC"
           },
           {
-            "name": "Rashee Rice",
+            "name": "Tee Higgins",
             "slot": "WR",
             "points": 0,
-            "projected": 10.38,
-            "pro_team": "KC"
+            "projected": 13.3,
+            "pro_team": "CIN"
           },
           {
             "name": "Luther Burden III",
             "slot": "WR",
             "points": 0,
-            "projected": 12.58,
+            "projected": 12.77,
             "pro_team": "CHI"
           },
           {
@@ -689,11 +689,11 @@
             "pro_team": "LV"
           },
           {
-            "name": "Omarion Hampton",
+            "name": "Rashee Rice",
             "slot": "FLX",
             "points": 0,
-            "projected": 15.88,
-            "pro_team": "LAC"
+            "projected": 10.38,
+            "pro_team": "KC"
           },
           {
             "name": "Browns D/ST",
@@ -719,11 +719,11 @@
             "pro_team": "NYG"
           },
           {
-            "name": "Tee Higgins",
+            "name": "D'Andre Swift",
             "slot": "BE",
             "points": 0,
-            "projected": 13.3,
-            "pro_team": "CIN"
+            "projected": 0.0,
+            "pro_team": "CHI"
           },
           {
             "name": "Dak Prescott",
@@ -754,18 +754,18 @@
             "pro_team": "PIT"
           },
           {
-            "name": "Chig Okonkwo",
-            "slot": "BE",
-            "points": 0,
-            "projected": 8.41,
-            "pro_team": "WSH"
-          },
-          {
             "name": "Jaylen Waddle",
             "slot": "BE",
             "points": 0,
             "projected": 9.65,
             "pro_team": "DEN"
+          },
+          {
+            "name": "AJ Barner",
+            "slot": "BE",
+            "points": 0,
+            "projected": 8.55,
+            "pro_team": "SEA"
           }
         ],
         "division": "Permian"
@@ -776,13 +776,13 @@
       "left": {
         "name": "Golden Eagles",
         "score": 0.0,
-        "projected": 133.91,
+        "projected": 134.0,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
             "points": 0,
-            "projected": 18.78,
+            "projected": 18.88,
             "pro_team": "CHI"
           },
           {
@@ -831,7 +831,7 @@
             "name": "Broncos D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 5.74,
+            "projected": 5.73,
             "pro_team": "DEN"
           },
           {
@@ -872,13 +872,6 @@
             "pro_team": "WSH"
           },
           {
-            "name": "Braelon Allen",
-            "slot": "BE",
-            "points": 0,
-            "projected": 9.13,
-            "pro_team": "NYJ"
-          },
-          {
             "name": "Hunter Henry",
             "slot": "BE",
             "points": 7.3,
@@ -891,6 +884,13 @@
             "points": 0,
             "projected": 3.7,
             "pro_team": "LAR"
+          },
+          {
+            "name": "Konata Mumpfield",
+            "slot": "BE",
+            "points": 0,
+            "projected": 9.19,
+            "pro_team": "LAR"
           }
         ],
         "division": "Permian"
@@ -898,7 +898,7 @@
       "right": {
         "name": "Robert's Roustabouts",
         "score": 31.1,
-        "projected": 126.87,
+        "projected": 126.99,
         "starters": [
           {
             "name": "Josh Allen",
@@ -946,7 +946,7 @@
             "name": "Tetairoa McMillan",
             "slot": "FLX",
             "points": 0,
-            "projected": 14.77,
+            "projected": 14.89,
             "pro_team": "CAR"
           },
           {
