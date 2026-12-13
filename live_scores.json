@@ -1,13 +1,13 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-13 19:14 UTC",
+  "updated_utc": "2026-12-13 19:40 UTC",
   "matchups": [
     {
       "id": "M1",
       "left": {
         "name": "Dylan's Team",
-        "score": 36.3,
-        "projected": 137.71,
+        "score": 41.0,
+        "projected": 136.87,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -19,14 +19,14 @@
           {
             "name": "Kyle Monangai",
             "slot": "RB",
-            "points": 10.2,
+            "points": 12.3,
             "projected": 17.5,
             "pro_team": "CHI"
           },
           {
             "name": "Sione Vaki",
             "slot": "RB",
-            "points": 3.5,
+            "points": 4.3,
             "projected": 16.78,
             "pro_team": "DET"
           },
@@ -54,7 +54,7 @@
           {
             "name": "Carnell Tate",
             "slot": "FLX",
-            "points": 10.6,
+            "points": 13.4,
             "projected": 15.1,
             "pro_team": "TEN"
           },
@@ -68,7 +68,7 @@
           {
             "name": "Jason Sanders",
             "slot": "K",
-            "points": 12.0,
+            "points": 11.0,
             "projected": 10.7,
             "pro_team": "NYJ"
           }
@@ -91,7 +91,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 3.9,
+            "points": 8.2,
             "projected": 13.01,
             "pro_team": "NYJ"
           },
@@ -112,7 +112,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": -0.92,
+            "points": 1.2,
             "projected": 17.31,
             "pro_team": "KC"
           },
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Andrea's Astounding Team",
-        "score": 35.98,
-        "projected": 99.82,
+        "score": 45.96,
+        "projected": 106.33,
         "starters": [
           {
             "name": "C.J. Stroud",
             "slot": "QB",
-            "points": 9.28,
+            "points": 10.86,
             "projected": 18.89,
             "pro_team": "HOU"
           },
@@ -176,14 +176,14 @@
           {
             "name": "Harold Fannin Jr.",
             "slot": "TE",
-            "points": 4.2,
+            "points": 7.0,
             "projected": 11.14,
             "pro_team": "CLE"
           },
           {
             "name": "Jacory Croskey-Merritt",
             "slot": "FLX",
-            "points": 5.8,
+            "points": 11.4,
             "projected": 10.25,
             "pro_team": "WSH"
           },
@@ -206,7 +206,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 3.9,
+            "points": 8.2,
             "projected": 13.01,
             "pro_team": "NYJ"
           },
@@ -227,7 +227,7 @@
           {
             "name": "Braelon Allen",
             "slot": "BE",
-            "points": 3.5,
+            "points": 4.4,
             "projected": 9.14,
             "pro_team": "NYJ"
           },
@@ -267,13 +267,13 @@
       "id": "M2",
       "left": {
         "name": "Ledger Legends",
-        "score": 53.98,
-        "projected": 146.85,
+        "score": 58.2,
+        "projected": 144.75,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
-            "points": 14.78,
+            "points": 15.8,
             "projected": 22.13,
             "pro_team": "DET"
           },
@@ -287,7 +287,7 @@
           {
             "name": "Jonah Coleman",
             "slot": "RB",
-            "points": 3.3,
+            "points": 3.4,
             "projected": 16.54,
             "pro_team": "DEN"
           },
@@ -301,7 +301,7 @@
           {
             "name": "Amon-Ra St. Brown",
             "slot": "WR",
-            "points": 15.4,
+            "points": 17.5,
             "projected": 22.21,
             "pro_team": "DET"
           },
@@ -329,7 +329,7 @@
           {
             "name": "Drew Stevens",
             "slot": "K",
-            "points": 6.0,
+            "points": 7.0,
             "projected": 9.8,
             "pro_team": "WSH"
           }
@@ -352,7 +352,7 @@
           {
             "name": "Emeka Egbuka",
             "slot": "BE",
-            "points": 2.1,
+            "points": 3.8,
             "projected": 11.58,
             "pro_team": "TB"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Jayden Daniels",
             "slot": "BE",
-            "points": 4.1,
+            "points": 4.46,
             "projected": 17.79,
             "pro_team": "WSH"
           },
@@ -389,13 +389,13 @@
       },
       "right": {
         "name": "The Wildcatters",
-        "score": 53.08,
-        "projected": 130.48,
+        "score": 55.6,
+        "projected": 127.93,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
-            "points": 14.78,
+            "points": 15.8,
             "projected": 22.13,
             "pro_team": "DET"
           },
@@ -437,7 +437,7 @@
           {
             "name": "Tony Pollard",
             "slot": "FLX",
-            "points": 4.3,
+            "points": 5.8,
             "projected": 16.99,
             "pro_team": "TEN"
           },
@@ -474,7 +474,7 @@
           {
             "name": "Breece Hall",
             "slot": "BE",
-            "points": 2.1,
+            "points": 5.3,
             "projected": 12.63,
             "pro_team": "NYJ"
           },
@@ -514,13 +514,13 @@
       "id": "M3",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 47.5,
-        "projected": 144.11,
+        "score": 50.48,
+        "projected": 141.27,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 9.2,
+            "points": 9.38,
             "projected": 18.57,
             "pro_team": "CIN"
           },
@@ -534,7 +534,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 20.3,
+            "points": 21.4,
             "projected": 22.57,
             "pro_team": "CAR"
           },
@@ -555,7 +555,7 @@
           {
             "name": "Travis Kelce",
             "slot": "TE",
-            "points": 4.7,
+            "points": 6.4,
             "projected": 10.89,
             "pro_team": "KC"
           },
@@ -620,14 +620,14 @@
           {
             "name": "Kyle Monangai",
             "slot": "BE",
-            "points": 10.2,
+            "points": 12.3,
             "projected": 17.5,
             "pro_team": "CHI"
           },
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 7.6,
+            "points": 10.44,
             "projected": 16.4,
             "pro_team": "TEN"
           },
@@ -643,13 +643,13 @@
       },
       "right": {
         "name": "Obi-Juan",
-        "score": 33.6,
-        "projected": 114.54,
+        "score": 37.68,
+        "projected": 113.14,
         "starters": [
           {
             "name": "Bryce Young",
             "slot": "QB",
-            "points": 14.6,
+            "points": 14.98,
             "projected": 17.68,
             "pro_team": "CAR"
           },
@@ -691,14 +691,14 @@
           {
             "name": "Rashee Rice",
             "slot": "FLX",
-            "points": 1.3,
+            "points": 3.0,
             "projected": 10.38,
             "pro_team": "KC"
           },
           {
             "name": "Browns D/ST",
             "slot": "D/ST",
-            "points": 10.0,
+            "points": 12.0,
             "projected": 7.14,
             "pro_team": "CLE"
           },
@@ -756,7 +756,7 @@
           {
             "name": "Jaylen Waddle",
             "slot": "BE",
-            "points": 5.4,
+            "points": 6.6,
             "projected": 9.65,
             "pro_team": "DEN"
           },
@@ -775,20 +775,20 @@
       "id": "M4",
       "left": {
         "name": "Golden Eagles",
-        "score": 34.76,
-        "projected": 132.07,
+        "score": 40.46,
+        "projected": 133.76,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
-            "points": 9.56,
+            "points": 9.76,
             "projected": 18.88,
             "pro_team": "CHI"
           },
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 5.8,
+            "points": 9.4,
             "projected": 21.98,
             "pro_team": "KC"
           },
@@ -809,7 +809,7 @@
           {
             "name": "Stefon Diggs",
             "slot": "WR",
-            "points": 3.4,
+            "points": 5.3,
             "projected": 10.53,
             "pro_team": "WSH"
           },
@@ -853,7 +853,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 4.4,
+            "points": 6.9,
             "projected": 12.34,
             "pro_team": "NO"
           },
@@ -897,8 +897,8 @@
       },
       "right": {
         "name": "Robert's Roustabouts",
-        "score": 54.8,
-        "projected": 121.15,
+        "score": 59.7,
+        "projected": 122.52,
         "starters": [
           {
             "name": "Josh Allen",
@@ -917,7 +917,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 5.8,
+            "points": 9.4,
             "projected": 21.98,
             "pro_team": "KC"
           },
@@ -945,7 +945,7 @@
           {
             "name": "Tetairoa McMillan",
             "slot": "FLX",
-            "points": 5.7,
+            "points": 7.0,
             "projected": 14.89,
             "pro_team": "CAR"
           },
@@ -989,7 +989,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": -0.92,
+            "points": 1.2,
             "projected": 17.31,
             "pro_team": "KC"
           },
@@ -1003,14 +1003,14 @@
           {
             "name": "Buccaneers D/ST",
             "slot": "BE",
-            "points": 7.0,
+            "points": 5.0,
             "projected": 6.08,
             "pro_team": "TB"
           },
           {
             "name": "RJ Harvey",
             "slot": "BE",
-            "points": 6.7,
+            "points": 6.6,
             "projected": 11.05,
             "pro_team": "DEN"
           }
