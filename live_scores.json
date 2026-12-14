@@ -1,13 +1,13 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-14 00:20 UTC",
+  "updated_utc": "2026-12-14 03:21 UTC",
   "matchups": [
     {
       "id": "M1",
       "left": {
         "name": "Dylan's Team",
-        "score": 94.28,
-        "projected": 117.76,
+        "score": 109.68,
+        "projected": 124.12,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -40,7 +40,7 @@
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 0,
+            "points": 15.4,
             "projected": 16.66,
             "pro_team": "GB"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Andrea's Astounding Team",
-        "score": 78.16,
-        "projected": 102.91,
+        "score": 81.46,
+        "projected": 98.44,
         "starters": [
           {
             "name": "C.J. Stroud",
@@ -162,7 +162,7 @@
           {
             "name": "Christian Watson",
             "slot": "WR",
-            "points": 0,
+            "points": 3.3,
             "projected": 14.35,
             "pro_team": "GB"
           },
@@ -241,14 +241,14 @@
           {
             "name": "Josh Jacobs",
             "slot": "BE",
-            "points": 0,
+            "points": 13.7,
             "projected": 15.57,
             "pro_team": "GB"
           },
           {
             "name": "Bills D/ST",
             "slot": "BE",
-            "points": 0,
+            "points": 2.0,
             "projected": 5.65,
             "pro_team": "BUF"
           },
@@ -268,7 +268,7 @@
       "left": {
         "name": "Ledger Legends",
         "score": 145.14,
-        "projected": 146.71,
+        "projected": 145.14,
         "starters": [
           {
             "name": "Jared Goff",
@@ -390,7 +390,7 @@
       "right": {
         "name": "The Wildcatters",
         "score": 122.44,
-        "projected": 134.66,
+        "projected": 135.36,
         "starters": [
           {
             "name": "Jared Goff",
@@ -515,7 +515,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 127.88,
-        "projected": 148.45,
+        "projected": 149.15,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -776,7 +776,7 @@
       "left": {
         "name": "Golden Eagles",
         "score": 145.28,
-        "projected": 149.11,
+        "projected": 145.28,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -897,20 +897,20 @@
       },
       "right": {
         "name": "Robert's Roustabouts",
-        "score": 77.5,
-        "projected": 114.26,
+        "score": 101.2,
+        "projected": 118.03,
         "starters": [
           {
             "name": "Josh Allen",
             "slot": "QB",
-            "points": 0,
+            "points": 12.0,
             "projected": 19.26,
             "pro_team": "BUF"
           },
           {
             "name": "James Cook III",
             "slot": "RB",
-            "points": 0,
+            "points": 11.7,
             "projected": 17.5,
             "pro_team": "BUF"
           },
@@ -968,7 +968,7 @@
           {
             "name": "DJ Moore",
             "slot": "BE",
-            "points": 0,
+            "points": 5.2,
             "projected": 12.09,
             "pro_team": "BUF"
           },
