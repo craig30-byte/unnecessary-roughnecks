@@ -1,13 +1,13 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-14 03:21 UTC",
+  "updated_utc": "2026-12-14 06:54 UTC",
   "matchups": [
     {
       "id": "M1",
       "left": {
         "name": "Dylan's Team",
-        "score": 109.68,
-        "projected": 124.12,
+        "score": 119.68,
+        "projected": 126.49,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -40,7 +40,7 @@
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 15.4,
+            "points": 25.4,
             "projected": 16.66,
             "pro_team": "GB"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Andrea's Astounding Team",
-        "score": 81.46,
-        "projected": 98.44,
+        "score": 94.96,
+        "projected": 105.37,
         "starters": [
           {
             "name": "C.J. Stroud",
@@ -162,7 +162,7 @@
           {
             "name": "Christian Watson",
             "slot": "WR",
-            "points": 3.3,
+            "points": 16.8,
             "projected": 14.35,
             "pro_team": "GB"
           },
@@ -241,14 +241,14 @@
           {
             "name": "Josh Jacobs",
             "slot": "BE",
-            "points": 13.7,
+            "points": 18.1,
             "projected": 15.57,
             "pro_team": "GB"
           },
           {
             "name": "Bills D/ST",
             "slot": "BE",
-            "points": 2.0,
+            "points": -6.0,
             "projected": 5.65,
             "pro_team": "BUF"
           },
@@ -897,20 +897,20 @@
       },
       "right": {
         "name": "Robert's Roustabouts",
-        "score": 101.2,
-        "projected": 118.03,
+        "score": 139.34,
+        "projected": 139.34,
         "starters": [
           {
             "name": "Josh Allen",
             "slot": "QB",
-            "points": 12.0,
+            "points": 35.14,
             "projected": 19.26,
             "pro_team": "BUF"
           },
           {
             "name": "James Cook III",
             "slot": "RB",
-            "points": 11.7,
+            "points": 26.7,
             "projected": 17.5,
             "pro_team": "BUF"
           },
@@ -968,7 +968,7 @@
           {
             "name": "DJ Moore",
             "slot": "BE",
-            "points": 5.2,
+            "points": 20.0,
             "projected": 12.09,
             "pro_team": "BUF"
           },
