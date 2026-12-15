@@ -1,13 +1,13 @@
 {
   "week": 14,
-  "updated_utc": "2026-12-14 16:09 UTC",
+  "updated_utc": "2026-12-15 19:56 UTC",
   "matchups": [
     {
       "id": "M1",
       "left": {
         "name": "Dylan's Team",
-        "score": 119.68,
-        "projected": 126.49,
+        "score": 129.68,
+        "projected": 134.86,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -61,7 +61,7 @@
           {
             "name": "Jaguars D/ST",
             "slot": "D/ST",
-            "points": 0,
+            "points": 10.0,
             "projected": 6.81,
             "pro_team": "JAX"
           },
@@ -98,7 +98,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 0,
+            "points": 13.9,
             "projected": 12.32,
             "pro_team": "JAX"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Andrea's Astounding Team",
-        "score": 94.96,
-        "projected": 105.37,
+        "score": 103.96,
+        "projected": 96.14,
         "starters": [
           {
             "name": "C.J. Stroud",
@@ -197,7 +197,7 @@
           {
             "name": "Cam Little",
             "slot": "K",
-            "points": 0,
+            "points": 9.0,
             "projected": 10.41,
             "pro_team": "JAX"
           }
@@ -255,7 +255,7 @@
           {
             "name": "Chris Rodriguez Jr.",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "JAX"
           }
@@ -268,7 +268,7 @@
       "left": {
         "name": "Ledger Legends",
         "score": 145.14,
-        "projected": 145.14,
+        "projected": 145.63,
         "starters": [
           {
             "name": "Jared Goff",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "The Wildcatters",
-        "score": 122.44,
-        "projected": 135.36,
+        "score": 131.84,
+        "projected": 136.33,
         "starters": [
           {
             "name": "Jared Goff",
@@ -402,7 +402,7 @@
           {
             "name": "Jaylen Warren",
             "slot": "RB",
-            "points": 0,
+            "points": 9.4,
             "projected": 12.92,
             "pro_team": "PIT"
           },
@@ -502,7 +502,7 @@
           {
             "name": "Jakobi Meyers",
             "slot": "BE",
-            "points": 0,
+            "points": 23.8,
             "projected": 12.54,
             "pro_team": "JAX"
           }
@@ -514,8 +514,8 @@
       "id": "M3",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 127.88,
-        "projected": 149.15,
+        "score": 162.68,
+        "projected": 133.35,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -548,7 +548,7 @@
           {
             "name": "Jakobi Meyers",
             "slot": "WR",
-            "points": 0,
+            "points": 23.8,
             "projected": 12.54,
             "pro_team": "JAX"
           },
@@ -576,7 +576,7 @@
           {
             "name": "Chris Boswell",
             "slot": "K",
-            "points": 0,
+            "points": 11.0,
             "projected": 8.73,
             "pro_team": "PIT"
           }
@@ -613,7 +613,7 @@
           {
             "name": "DK Metcalf",
             "slot": "BE",
-            "points": 0,
+            "points": 12.1,
             "projected": 9.9,
             "pro_team": "PIT"
           },
@@ -643,8 +643,8 @@
       },
       "right": {
         "name": "Obi-Juan",
-        "score": 99.18,
-        "projected": 109.59,
+        "score": 108.18,
+        "projected": 121.28,
         "starters": [
           {
             "name": "Bryce Young",
@@ -705,7 +705,7 @@
           {
             "name": "Cam Little",
             "slot": "K",
-            "points": 0,
+            "points": 9.0,
             "projected": 10.41,
             "pro_team": "JAX"
           }
@@ -735,7 +735,7 @@
           {
             "name": "Brian Thomas Jr.",
             "slot": "BE",
-            "points": 0,
+            "points": 2.0,
             "projected": 5.9,
             "pro_team": "JAX"
           },
@@ -749,7 +749,7 @@
           {
             "name": "Rico Dowdle",
             "slot": "BE",
-            "points": 0,
+            "points": 4.5,
             "projected": 7.08,
             "pro_team": "PIT"
           },
@@ -776,7 +776,7 @@
       "left": {
         "name": "Golden Eagles",
         "score": 145.28,
-        "projected": 145.28,
+        "projected": 132.25,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -898,7 +898,7 @@
       "right": {
         "name": "Robert's Roustabouts",
         "score": 139.34,
-        "projected": 139.34,
+        "projected": 137.29,
         "starters": [
           {
             "name": "Josh Allen",
@@ -982,7 +982,7 @@
           {
             "name": "Michael Pittman Jr.",
             "slot": "BE",
-            "points": 0,
+            "points": 1.7,
             "projected": 4.47,
             "pro_team": "PIT"
           },
