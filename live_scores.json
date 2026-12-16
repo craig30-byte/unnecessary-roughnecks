@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-16 17:04 UTC",
+  "updated_utc": "2026-12-16 18:00 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -136,21 +136,21 @@
       "right": {
         "name": "Ledger Legends",
         "score": 0.0,
-        "projected": 136.73,
+        "projected": 144.63,
         "starters": [
           {
-            "name": "Jared Goff",
+            "name": "Jayden Daniels",
             "slot": "QB",
             "points": 0,
-            "projected": 15.02,
-            "pro_team": "DET"
+            "projected": 18.89,
+            "pro_team": "WSH"
           },
           {
-            "name": "Rhamondre Stevenson",
+            "name": "Blake Corum",
             "slot": "RB",
             "points": 0,
-            "projected": 13.47,
-            "pro_team": "NE"
+            "projected": 19.46,
+            "pro_team": "LAR"
           },
           {
             "name": "Jonah Coleman",
@@ -181,11 +181,11 @@
             "pro_team": "LV"
           },
           {
-            "name": "Blake Corum",
+            "name": "Ashton Jeanty",
             "slot": "FLX",
             "points": 0,
-            "projected": 19.46,
-            "pro_team": "LAR"
+            "projected": 15.12,
+            "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
@@ -195,21 +195,14 @@
             "pro_team": "DEN"
           },
           {
-            "name": "Drew Stevens",
+            "name": "Jason Sanders",
             "slot": "K",
             "points": 0,
-            "projected": 10.83,
-            "pro_team": "WSH"
+            "projected": 13.2,
+            "pro_team": "NYJ"
           }
         ],
         "bench": [
-          {
-            "name": "Ashton Jeanty",
-            "slot": "BE",
-            "points": 0,
-            "projected": 15.12,
-            "pro_team": "LV"
-          },
           {
             "name": "Cam Skattebo",
             "slot": "BE",
@@ -223,6 +216,13 @@
             "points": 0,
             "projected": 11.86,
             "pro_team": "TB"
+          },
+          {
+            "name": "Rhamondre Stevenson",
+            "slot": "BE",
+            "points": 0,
+            "projected": 13.47,
+            "pro_team": "NE"
           },
           {
             "name": "Isaiah Likely",
@@ -239,11 +239,11 @@
             "pro_team": "CLE"
           },
           {
-            "name": "Jayden Daniels",
+            "name": "Jared Goff",
             "slot": "BE",
             "points": 0,
-            "projected": 18.89,
-            "pro_team": "WSH"
+            "projected": 15.02,
+            "pro_team": "DET"
           },
           {
             "name": "Pat Bryant",
