@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-17 22:40 UTC",
+  "updated_utc": "2026-12-17 22:50 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 0.0,
-        "projected": 138.15,
+        "projected": 137.97,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -306,11 +306,11 @@
             "pro_team": "ARI"
           },
           {
-            "name": "Omarion Hampton",
+            "name": "DK Metcalf",
             "slot": "FLX",
             "points": 0,
-            "projected": 11.61,
-            "pro_team": "LAC"
+            "projected": 11.43,
+            "pro_team": "PIT"
           },
           {
             "name": "Seahawks D/ST",
@@ -350,13 +350,6 @@
             "pro_team": "TB"
           },
           {
-            "name": "DK Metcalf",
-            "slot": "BE",
-            "points": 0,
-            "projected": 11.43,
-            "pro_team": "PIT"
-          },
-          {
             "name": "Travis Kelce",
             "slot": "BE",
             "points": 0,
@@ -383,6 +376,13 @@
             "points": 0,
             "projected": 18.09,
             "pro_team": "TEN"
+          },
+          {
+            "name": "Omarion Hampton",
+            "slot": "BE",
+            "points": 0,
+            "projected": 11.61,
+            "pro_team": "LAC"
           }
         ],
         "division": "Powder River"
