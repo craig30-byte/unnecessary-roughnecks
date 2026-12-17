@@ -1,19 +1,19 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-16 18:00 UTC",
+  "updated_utc": "2026-12-17 17:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 0.0,
-        "projected": 145.94,
+        "projected": 145.95,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
             "points": 0,
-            "projected": 22.98,
+            "projected": 22.99,
             "pro_team": "SF"
           },
           {
@@ -110,17 +110,10 @@
             "pro_team": "LAR"
           },
           {
-            "name": "Jaguars D/ST",
-            "slot": "BE",
-            "points": 0,
-            "projected": 6.41,
-            "pro_team": "JAX"
-          },
-          {
             "name": "Quinshon Judkins",
             "slot": "BE",
             "points": 0,
-            "projected": 14.1,
+            "projected": 14.09,
             "pro_team": "CLE"
           },
           {
@@ -129,6 +122,13 @@
             "points": 0,
             "projected": 13.58,
             "pro_team": "MIA"
+          },
+          {
+            "name": "Sean Tucker",
+            "slot": "BE",
+            "points": 0,
+            "projected": 14.25,
+            "pro_team": "TB"
           }
         ],
         "division": "Permian"
@@ -207,7 +207,7 @@
             "name": "Cam Skattebo",
             "slot": "BE",
             "points": 0,
-            "projected": 9.92,
+            "projected": 9.93,
             "pro_team": "NYG"
           },
           {
@@ -228,14 +228,14 @@
             "name": "Isaiah Likely",
             "slot": "BE",
             "points": 0,
-            "projected": 12.52,
+            "projected": 12.51,
             "pro_team": "NYG"
           },
           {
             "name": "Denzel Boston",
             "slot": "BE",
             "points": 0,
-            "projected": 11.03,
+            "projected": 11.04,
             "pro_team": "CLE"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 0.0,
-        "projected": 126.52,
+        "projected": 138.15,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -306,11 +306,11 @@
             "pro_team": "ARI"
           },
           {
-            "name": "Bucky Irving",
+            "name": "Omarion Hampton",
             "slot": "FLX",
             "points": 0,
-            "projected": 0.0,
-            "pro_team": "TB"
+            "projected": 11.63,
+            "pro_team": "LAC"
           },
           {
             "name": "Seahawks D/ST",
@@ -339,8 +339,15 @@
             "name": "Quinshon Judkins",
             "slot": "BE",
             "points": 0,
-            "projected": 14.1,
+            "projected": 14.09,
             "pro_team": "CLE"
+          },
+          {
+            "name": "Bucky Irving",
+            "slot": "BE",
+            "points": 0,
+            "projected": 0.0,
+            "pro_team": "TB"
           },
           {
             "name": "DK Metcalf",
@@ -376,13 +383,6 @@
             "points": 0,
             "projected": 18.09,
             "pro_team": "TEN"
-          },
-          {
-            "name": "Omarion Hampton",
-            "slot": "BE",
-            "points": 0,
-            "projected": 11.0,
-            "pro_team": "LAC"
           }
         ],
         "division": "Powder River"
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 0.0,
-        "projected": 136.89,
+        "projected": 146.11,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -421,17 +421,17 @@
             "pro_team": "SEA"
           },
           {
-            "name": "Stefon Diggs",
+            "name": "CeeDee Lamb",
             "slot": "WR",
             "points": 0,
-            "projected": 11.12,
-            "pro_team": "WSH"
+            "projected": 20.36,
+            "pro_team": "DAL"
           },
           {
             "name": "Isaiah Likely",
             "slot": "TE",
             "points": 0,
-            "projected": 12.52,
+            "projected": 12.51,
             "pro_team": "NYG"
           },
           {
@@ -458,13 +458,6 @@
         ],
         "bench": [
           {
-            "name": "CeeDee Lamb",
-            "slot": "BE",
-            "points": 0,
-            "projected": 20.36,
-            "pro_team": "DAL"
-          },
-          {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
             "points": 0,
@@ -477,6 +470,13 @@
             "points": 0,
             "projected": 15.63,
             "pro_team": "LAR"
+          },
+          {
+            "name": "Stefon Diggs",
+            "slot": "BE",
+            "points": 0,
+            "projected": 11.12,
+            "pro_team": "WSH"
           },
           {
             "name": "Deebo Samuel Sr.",
