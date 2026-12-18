@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 03:40 UTC",
+  "updated_utc": "2026-12-18 03:50 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 32.32,
-        "projected": 150.41,
+        "projected": 148.34,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 24.1,
-        "projected": 146.0,
+        "projected": 144.8,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -380,7 +380,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "BE",
-            "points": 5.9,
+            "points": 8.6,
             "projected": 11.61,
             "pro_team": "LAC"
           }
