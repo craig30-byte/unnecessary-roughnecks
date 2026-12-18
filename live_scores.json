@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 06:11 UTC",
+  "updated_utc": "2026-12-18 17:00 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -85,7 +85,7 @@
             "name": "DeVonta Smith",
             "slot": "BE",
             "points": 0,
-            "projected": 14.06,
+            "projected": 14.73,
             "pro_team": "PHI"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 28.2,
-        "projected": 144.74,
+        "projected": 144.64,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -316,7 +316,7 @@
             "name": "Seahawks D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 9.3,
+            "projected": 9.19,
             "pro_team": "SEA"
           },
           {
@@ -381,7 +381,7 @@
             "name": "Omarion Hampton",
             "slot": "BE",
             "points": 8.6,
-            "projected": 11.61,
+            "projected": 11.62,
             "pro_team": "LAC"
           }
         ],
