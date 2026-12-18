@@ -1,18 +1,18 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 03:00 UTC",
+  "updated_utc": "2026-12-18 03:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 25.32,
-        "projected": 152.59,
+        "score": 32.24,
+        "projected": 156.8,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 14.92,
+            "points": 21.84,
             "projected": 22.99,
             "pro_team": "SF"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 24.0,
-        "projected": 151.2,
+        "score": 24.2,
+        "projected": 149.84,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -273,7 +273,7 @@
           {
             "name": "Christian McCaffrey",
             "slot": "RB",
-            "points": 24.0,
+            "points": 24.2,
             "projected": 21.43,
             "pro_team": "SF"
           },
