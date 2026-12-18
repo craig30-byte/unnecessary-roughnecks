@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 04:00 UTC",
+  "updated_utc": "2026-12-18 04:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 36.38,
-        "projected": 148.8,
+        "projected": 146.65,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 28.2,
-        "projected": 146.82,
+        "projected": 145.57,
         "starters": [
           {
             "name": "Joe Burrow",
