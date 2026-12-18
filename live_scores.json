@@ -1,18 +1,18 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 02:00 UTC",
+  "updated_utc": "2026-12-18 02:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 12.56,
-        "projected": 147.85,
+        "score": 26.28,
+        "projected": 158.93,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 9.76,
+            "points": 15.88,
             "projected": 22.99,
             "pro_team": "SF"
           },
@@ -47,7 +47,7 @@
           {
             "name": "George Kittle",
             "slot": "TE",
-            "points": 2.8,
+            "points": 10.4,
             "projected": 14.09,
             "pro_team": "SF"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 16.0,
-        "projected": 147.83,
+        "score": 18.9,
+        "projected": 149.21,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -273,7 +273,7 @@
           {
             "name": "Christian McCaffrey",
             "slot": "RB",
-            "points": 16.0,
+            "points": 18.9,
             "projected": 21.43,
             "pro_team": "SF"
           },
@@ -380,7 +380,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "BE",
-            "points": 1.7,
+            "points": 1.9,
             "projected": 11.61,
             "pro_team": "LAC"
           }
@@ -481,7 +481,7 @@
           {
             "name": "Deebo Samuel Sr.",
             "slot": "BE",
-            "points": 1.4,
+            "points": 5.3,
             "projected": 14.32,
             "pro_team": "SF"
           },
