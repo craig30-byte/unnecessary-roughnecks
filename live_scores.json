@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-18 19:00 UTC",
+  "updated_utc": "2026-12-18 19:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 36.38,
-        "projected": 145.2,
+        "projected": 144.76,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -27,7 +27,7 @@
             "name": "Bhayshul Tuten",
             "slot": "RB",
             "points": 0,
-            "projected": 15.15,
+            "projected": 14.7,
             "pro_team": "JAX"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 28.2,
-        "projected": 144.64,
+        "projected": 144.66,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -309,7 +309,7 @@
             "name": "DK Metcalf",
             "slot": "FLX",
             "points": 0,
-            "projected": 11.43,
+            "projected": 11.46,
             "pro_team": "PIT"
           },
           {
@@ -367,7 +367,7 @@
             "name": "Jakobi Meyers",
             "slot": "BE",
             "points": 0,
-            "projected": 10.26,
+            "projected": 9.28,
             "pro_team": "JAX"
           },
           {
@@ -475,7 +475,7 @@
             "name": "Stefon Diggs",
             "slot": "BE",
             "points": 0,
-            "projected": 11.12,
+            "projected": 11.18,
             "pro_team": "WSH"
           },
           {
@@ -496,7 +496,7 @@
             "name": "Rams D/ST",
             "slot": "BE",
             "points": 0,
-            "projected": 5.41,
+            "projected": 5.33,
             "pro_team": "LAR"
           },
           {
