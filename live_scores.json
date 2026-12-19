@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-19 23:30 UTC",
+  "updated_utc": "2026-12-19 23:40 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 4.5,
-        "projected": 137.81,
+        "score": 6.9,
+        "projected": 138.53,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -162,7 +162,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 4.5,
+            "points": 6.9,
             "projected": 21.07,
             "pro_team": "SEA"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 36.2,
-        "projected": 144.03,
+        "projected": 143.93,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 8.1,
-        "projected": 132.26,
+        "score": 12.6,
+        "projected": 133.49,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -409,14 +409,14 @@
           {
             "name": "Zach Charbonnet",
             "slot": "RB",
-            "points": 3.6,
+            "points": 5.7,
             "projected": 19.77,
             "pro_team": "SEA"
           },
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 4.5,
+            "points": 6.9,
             "projected": 21.07,
             "pro_team": "SEA"
           },
