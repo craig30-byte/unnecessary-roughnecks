@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-19 23:40 UTC",
+  "updated_utc": "2026-12-19 23:50 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -84,7 +84,7 @@
           {
             "name": "DeVonta Smith",
             "slot": "BE",
-            "points": 2.0,
+            "points": 16.3,
             "projected": 14.73,
             "pro_team": "PHI"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 6.9,
-        "projected": 138.53,
+        "projected": 137.35,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 36.2,
-        "projected": 143.93,
+        "score": 34.2,
+        "projected": 142.53,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -315,7 +315,7 @@
           {
             "name": "Seahawks D/ST",
             "slot": "D/ST",
-            "points": 8.0,
+            "points": 6.0,
             "projected": 9.19,
             "pro_team": "SEA"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 12.6,
-        "projected": 133.49,
+        "score": 13.5,
+        "projected": 132.11,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -409,7 +409,7 @@
           {
             "name": "Zach Charbonnet",
             "slot": "RB",
-            "points": 5.7,
+            "points": 6.6,
             "projected": 19.77,
             "pro_team": "SEA"
           },
