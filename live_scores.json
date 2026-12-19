@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-19 23:00 UTC",
+  "updated_utc": "2026-12-19 23:10 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 4.5,
-        "projected": 138.94,
+        "projected": 138.64,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 35.2,
-        "projected": 143.61,
+        "projected": 143.58,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 6.9,
-        "projected": 133.25,
+        "score": 7.6,
+        "projected": 133.36,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -409,7 +409,7 @@
           {
             "name": "Zach Charbonnet",
             "slot": "RB",
-            "points": 2.4,
+            "points": 3.1,
             "projected": 19.77,
             "pro_team": "SEA"
           },
