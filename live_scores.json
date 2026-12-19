@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-19 20:30 UTC",
+  "updated_utc": "2026-12-19 20:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 36.38,
-        "projected": 145.7,
+        "projected": 145.46,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -20,7 +20,7 @@
             "name": "Jahmyr Gibbs",
             "slot": "RB",
             "points": 0,
-            "projected": 23.06,
+            "projected": 22.92,
             "pro_team": "DET"
           },
           {
@@ -55,7 +55,7 @@
             "name": "Drake London",
             "slot": "FLX",
             "points": 0,
-            "projected": 15.16,
+            "projected": 15.06,
             "pro_team": "ATL"
           },
           {
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 0.0,
-        "projected": 144.58,
+        "projected": 144.59,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -207,7 +207,7 @@
             "name": "Cam Skattebo",
             "slot": "BE",
             "points": 0,
-            "projected": 9.88,
+            "projected": 9.89,
             "pro_team": "NYG"
           },
           {
@@ -221,28 +221,28 @@
             "name": "Rhamondre Stevenson",
             "slot": "BE",
             "points": 0,
-            "projected": 13.47,
+            "projected": 12.53,
             "pro_team": "NE"
           },
           {
             "name": "Isaiah Likely",
             "slot": "BE",
             "points": 0,
-            "projected": 12.43,
+            "projected": 12.46,
             "pro_team": "NYG"
           },
           {
             "name": "Denzel Boston",
             "slot": "BE",
             "points": 0,
-            "projected": 0.0,
+            "projected": 10.71,
             "pro_team": "CLE"
           },
           {
             "name": "Jared Goff",
             "slot": "BE",
             "points": 0,
-            "projected": 15.01,
+            "projected": 15.0,
             "pro_team": "DET"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 28.2,
-        "projected": 144.66,
+        "projected": 144.67,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -288,14 +288,14 @@
             "name": "George Pickens",
             "slot": "WR",
             "points": 0,
-            "projected": 13.99,
+            "projected": 13.98,
             "pro_team": "DAL"
           },
           {
             "name": "Rome Odunze",
             "slot": "WR",
             "points": 0,
-            "projected": 12.79,
+            "projected": 12.81,
             "pro_team": "CHI"
           },
           {
@@ -360,7 +360,7 @@
             "name": "Kyle Monangai",
             "slot": "BE",
             "points": 0,
-            "projected": 9.6,
+            "projected": 9.61,
             "pro_team": "CHI"
           },
           {
@@ -390,13 +390,13 @@
       "right": {
         "name": "Golden Eagles",
         "score": 0.0,
-        "projected": 145.99,
+        "projected": 146.01,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
             "points": 0,
-            "projected": 16.78,
+            "projected": 16.79,
             "pro_team": "CHI"
           },
           {
@@ -424,14 +424,14 @@
             "name": "CeeDee Lamb",
             "slot": "WR",
             "points": 0,
-            "projected": 20.36,
+            "projected": 20.34,
             "pro_team": "DAL"
           },
           {
             "name": "Isaiah Likely",
             "slot": "TE",
             "points": 0,
-            "projected": 12.43,
+            "projected": 12.46,
             "pro_team": "NYG"
           },
           {
@@ -489,7 +489,7 @@
             "name": "Hunter Henry",
             "slot": "BE",
             "points": 0,
-            "projected": 6.95,
+            "projected": 6.96,
             "pro_team": "NE"
           },
           {
