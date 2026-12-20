@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 20:23 UTC",
+  "updated_utc": "2026-12-20 20:30 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 68.38,
-        "projected": 116.87,
+        "score": 69.58,
+        "projected": 117.16,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,7 +26,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 18.5,
+            "points": 19.7,
             "projected": 15.53,
             "pro_team": "TB"
           },
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 26.88,
-        "projected": 135.15,
+        "score": 33.28,
+        "projected": 140.59,
         "starters": [
           {
             "name": "Jayden Daniels",
             "slot": "QB",
-            "points": 9.38,
+            "points": 15.78,
             "projected": 18.89,
             "pro_team": "WSH"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 91.46,
-        "projected": 140.44,
+        "score": 92.86,
+        "projected": 138.9,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 23.4,
+            "points": 24.8,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 66.74,
-        "projected": 138.36,
+        "score": 67.74,
+        "projected": 138.17,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -451,7 +451,7 @@
           {
             "name": "Ka'imi Fairbairn",
             "slot": "K",
-            "points": 5.0,
+            "points": 6.0,
             "projected": 10.28,
             "pro_team": "HOU"
           }
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 7.9,
+            "points": 14.1,
             "projected": 12.66,
             "pro_team": "NO"
           },
