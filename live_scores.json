@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 19:10 UTC",
+  "updated_utc": "2026-12-20 19:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 54.98,
-        "projected": 129.27,
+        "score": 55.88,
+        "projected": 127.49,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,7 +26,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 10.6,
+            "points": 11.5,
             "projected": 15.38,
             "pro_team": "TB"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 27.82,
-        "projected": 142.24,
+        "projected": 141.89,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 62.54,
-        "projected": 134.18,
+        "score": 72.94,
+        "projected": 138.98,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 1.7,
+            "points": 9.7,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -308,7 +308,7 @@
           {
             "name": "DK Metcalf",
             "slot": "FLX",
-            "points": 2.8,
+            "points": 5.2,
             "projected": 11.47,
             "pro_team": "PIT"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 15.54,
+            "points": 17.22,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 57.74,
-        "projected": 137.06,
+        "projected": 136.0,
         "starters": [
           {
             "name": "Caleb Williams",
