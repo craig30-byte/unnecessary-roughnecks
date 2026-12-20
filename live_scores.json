@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 00:00 UTC",
+  "updated_utc": "2026-12-20 00:10 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -84,7 +84,7 @@
           {
             "name": "DeVonta Smith",
             "slot": "BE",
-            "points": 16.3,
+            "points": 17.7,
             "projected": 14.73,
             "pro_team": "PHI"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 17.5,
-        "projected": 146.81,
+        "projected": 145.84,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 34.2,
-        "projected": 142.35,
+        "projected": 142.21,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 25.2,
-        "projected": 141.59,
+        "projected": 139.73,
         "starters": [
           {
             "name": "Caleb Williams",
