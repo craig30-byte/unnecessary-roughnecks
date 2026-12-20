@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 23:20 UTC",
+  "updated_utc": "2026-12-20 23:30 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 72.18,
-        "projected": 106.53,
+        "projected": 106.21,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 108.78,
-        "projected": 157.49,
+        "score": 106.78,
+        "projected": 152.43,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -190,7 +190,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 4.0,
+            "points": 2.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -248,7 +248,7 @@
           {
             "name": "Pat Bryant",
             "slot": "BE",
-            "points": 18.1,
+            "points": 21.4,
             "projected": 11.7,
             "pro_team": "DEN"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 119.38,
-        "projected": 128.67,
+        "projected": 127.51,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 94.14,
-        "projected": 131.4,
+        "score": 92.14,
+        "projected": 128.46,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -444,7 +444,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 4.0,
+            "points": 2.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 10.0,
+            "points": 11.0,
             "projected": 5.38,
             "pro_team": "LAR"
           },
