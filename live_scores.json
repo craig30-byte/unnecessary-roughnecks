@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 21:00 UTC",
+  "updated_utc": "2026-12-20 21:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 71.18,
-        "projected": 112.27,
+        "projected": 111.93,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -77,7 +77,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 13.26,
             "pro_team": "NYJ"
           },
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 11.7,
+            "points": 13.0,
             "projected": 14.71,
             "pro_team": "JAX"
           },
@@ -112,7 +112,7 @@
           {
             "name": "Jason Sanders",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 31.28,
-        "projected": 135.87,
+        "projected": 135.51,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -197,7 +197,7 @@
           {
             "name": "Jason Sanders",
             "slot": "K",
-            "points": 0,
+            "points": 0.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 100.38,
-        "projected": 132.56,
+        "projected": 129.3,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -301,7 +301,7 @@
           {
             "name": "Trey McBride",
             "slot": "TE",
-            "points": 0,
+            "points": 0.0,
             "projected": 15.21,
             "pro_team": "ARI"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 18.86,
+            "points": 18.76,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 67.74,
-        "projected": 134.41,
+        "projected": 133.88,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 14.2,
+            "points": 14.4,
             "projected": 12.66,
             "pro_team": "NO"
           },
