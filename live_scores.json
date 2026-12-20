@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 18:30 UTC",
+  "updated_utc": "2026-12-20 18:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 42.28,
-        "projected": 140.45,
+        "score": 46.98,
+        "projected": 141.64,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,14 +26,14 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 0.8,
+            "points": 3.9,
             "projected": 15.38,
             "pro_team": "TB"
           },
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 0.0,
+            "points": 1.6,
             "projected": 18.02,
             "pro_team": "GB"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 19.76,
-        "projected": 139.31,
+        "projected": 138.55,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -260,13 +260,13 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 56.5,
-        "projected": 142.59,
+        "score": 59.9,
+        "projected": 141.77,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 6.4,
+            "points": 6.8,
             "projected": 21.88,
             "pro_team": "CIN"
           },
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 0.7,
+            "points": 0.9,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -308,7 +308,7 @@
           {
             "name": "DK Metcalf",
             "slot": "FLX",
-            "points": 0.0,
+            "points": 2.8,
             "projected": 11.47,
             "pro_team": "PIT"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 12.38,
+            "points": 13.3,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 57.74,
-        "projected": 141.79,
+        "projected": 140.5,
         "starters": [
           {
             "name": "Caleb Williams",
