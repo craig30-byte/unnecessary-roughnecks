@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 21:10 UTC",
+  "updated_utc": "2026-12-20 21:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 71.18,
-        "projected": 111.93,
+        "projected": 111.56,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 13.0,
+            "points": 13.9,
             "projected": 14.71,
             "pro_team": "JAX"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 31.28,
-        "projected": 135.51,
+        "projected": 134.86,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -213,7 +213,7 @@
           {
             "name": "Emeka Egbuka",
             "slot": "BE",
-            "points": 1.2,
+            "points": 4.1,
             "projected": 11.86,
             "pro_team": "TB"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 100.38,
-        "projected": 129.3,
+        "projected": 128.55,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 67.74,
-        "projected": 133.88,
+        "projected": 133.54,
         "starters": [
           {
             "name": "Caleb Williams",
