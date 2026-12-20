@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 23:00 UTC",
+  "updated_utc": "2026-12-20 23:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 72.18,
-        "projected": 107.48,
+        "projected": 106.96,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -77,7 +77,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 8.5,
+            "points": 10.6,
             "projected": 13.26,
             "pro_team": "NYJ"
           },
@@ -112,7 +112,7 @@
           {
             "name": "Jason Sanders",
             "slot": "BE",
-            "points": 5.0,
+            "points": 8.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 102.58,
-        "projected": 160.34,
+        "score": 106.58,
+        "projected": 159.89,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -148,7 +148,7 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 16.9,
+            "points": 17.1,
             "projected": 19.46,
             "pro_team": "LAR"
           },
@@ -183,21 +183,21 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 20.4,
+            "points": 20.2,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 3.0,
+            "points": 4.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
           {
             "name": "Jason Sanders",
             "slot": "K",
-            "points": 5.0,
+            "points": 8.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 119.38,
-        "projected": 132.4,
+        "projected": 130.48,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 93.34,
-        "projected": 134.94,
+        "score": 94.14,
+        "projected": 133.36,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -437,14 +437,14 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 20.4,
+            "points": 20.2,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 3.0,
+            "points": 4.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 7.0,
+            "points": 10.0,
             "projected": 5.38,
             "pro_team": "LAR"
           },
