@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 17:50 UTC",
+  "updated_utc": "2026-12-20 18:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 36.38,
-        "projected": 145.47,
+        "projected": 146.15,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -24,11 +24,11 @@
             "pro_team": "DET"
           },
           {
-            "name": "Bhayshul Tuten",
+            "name": "Sean Tucker",
             "slot": "RB",
             "points": 0,
-            "projected": 14.7,
-            "pro_team": "JAX"
+            "projected": 15.38,
+            "pro_team": "TB"
           },
           {
             "name": "Matthew Golden",
@@ -89,6 +89,13 @@
             "pro_team": "PHI"
           },
           {
+            "name": "Bhayshul Tuten",
+            "slot": "BE",
+            "points": 0,
+            "projected": 14.7,
+            "pro_team": "JAX"
+          },
+          {
             "name": "Brandon Aubrey",
             "slot": "BE",
             "points": 0,
@@ -122,13 +129,6 @@
             "points": 0,
             "projected": 0.0,
             "pro_team": "MIA"
-          },
-          {
-            "name": "Sean Tucker",
-            "slot": "BE",
-            "points": 0,
-            "projected": 15.38,
-            "pro_team": "TB"
           }
         ],
         "division": "Permian"
