@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 18:00 UTC",
+  "updated_utc": "2026-12-20 18:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 36.38,
-        "projected": 146.15,
+        "score": 39.98,
+        "projected": 145.95,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,21 +26,21 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 0,
+            "points": 0.6,
             "projected": 15.38,
             "pro_team": "TB"
           },
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 0,
+            "points": 0.0,
             "projected": 18.02,
             "pro_team": "GB"
           },
           {
             "name": "Carnell Tate",
             "slot": "WR",
-            "points": 0,
+            "points": 3.0,
             "projected": 16.85,
             "pro_team": "TEN"
           },
@@ -54,7 +54,7 @@
           {
             "name": "Drake London",
             "slot": "FLX",
-            "points": 0,
+            "points": 0.0,
             "projected": 15.06,
             "pro_team": "ATL"
           },
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 14.7,
             "pro_team": "JAX"
           },
@@ -119,14 +119,14 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "CLE"
           },
           {
             "name": "Ollie Gordon II",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "MIA"
           }
@@ -136,12 +136,12 @@
       "right": {
         "name": "Ledger Legends",
         "score": 17.5,
-        "projected": 141.01,
+        "projected": 139.79,
         "starters": [
           {
             "name": "Jayden Daniels",
             "slot": "QB",
-            "points": 0,
+            "points": 0.0,
             "projected": 18.89,
             "pro_team": "WSH"
           },
@@ -206,14 +206,14 @@
           {
             "name": "Cam Skattebo",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 9.89,
             "pro_team": "NYG"
           },
           {
             "name": "Emeka Egbuka",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 11.86,
             "pro_team": "TB"
           },
@@ -227,14 +227,14 @@
           {
             "name": "Isaiah Likely",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 12.46,
             "pro_team": "NYG"
           },
           {
             "name": "Denzel Boston",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 10.71,
             "pro_team": "CLE"
           },
@@ -260,13 +260,13 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 49.4,
-        "projected": 145.45,
+        "score": 49.84,
+        "projected": 142.64,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 0,
+            "points": 0.44,
             "projected": 21.88,
             "pro_team": "CIN"
           },
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 0,
+            "points": 0.0,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -308,7 +308,7 @@
           {
             "name": "DK Metcalf",
             "slot": "FLX",
-            "points": 0,
+            "points": 0.0,
             "projected": 11.47,
             "pro_team": "PIT"
           },
@@ -322,7 +322,7 @@
           {
             "name": "Spencer Shrader",
             "slot": "K",
-            "points": 0,
+            "points": 0.0,
             "projected": 11.54,
             "pro_team": "IND"
           }
@@ -338,14 +338,14 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "CLE"
           },
           {
             "name": "Bucky Irving",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "TB"
           },
@@ -366,14 +366,14 @@
           {
             "name": "Jakobi Meyers",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 9.28,
             "pro_team": "JAX"
           },
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 0,
+            "points": 6.32,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 57.74,
-        "projected": 146.12,
+        "projected": 144.94,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -430,7 +430,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "TE",
-            "points": 0,
+            "points": 0.0,
             "projected": 12.46,
             "pro_team": "NYG"
           },
@@ -451,7 +451,7 @@
           {
             "name": "Ka'imi Fairbairn",
             "slot": "K",
-            "points": 0,
+            "points": 0.0,
             "projected": 10.28,
             "pro_team": "HOU"
           }
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 12.66,
             "pro_team": "NO"
           },
@@ -474,7 +474,7 @@
           {
             "name": "Stefon Diggs",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 11.18,
             "pro_team": "WSH"
           },
