@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 03:00 UTC",
+  "updated_utc": "2026-12-20 03:10 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 44.1,
-        "projected": 135.02,
+        "projected": 134.29,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 43.74,
-        "projected": 140.52,
+        "projected": 139.56,
         "starters": [
           {
             "name": "Caleb Williams",
