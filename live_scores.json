@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 18:40 UTC",
+  "updated_utc": "2026-12-20 18:50 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 46.98,
-        "projected": 141.64,
+        "score": 52.08,
+        "projected": 142.01,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,14 +26,14 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 3.9,
+            "points": 10.0,
             "projected": 15.38,
             "pro_team": "TB"
           },
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 1.6,
+            "points": 0.6,
             "projected": 18.02,
             "pro_team": "GB"
           },
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 1.2,
+            "points": 1.8,
             "projected": 14.7,
             "pro_team": "JAX"
           },
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 19.76,
-        "projected": 138.55,
+        "score": 20.86,
+        "projected": 137.69,
         "starters": [
           {
             "name": "Jayden Daniels",
             "slot": "QB",
-            "points": 2.26,
+            "points": 3.36,
             "projected": 18.89,
             "pro_team": "WSH"
           },
@@ -213,7 +213,7 @@
           {
             "name": "Emeka Egbuka",
             "slot": "BE",
-            "points": 0.0,
+            "points": 1.2,
             "projected": 11.86,
             "pro_team": "TB"
           },
@@ -234,7 +234,7 @@
           {
             "name": "Denzel Boston",
             "slot": "BE",
-            "points": 0.0,
+            "points": 2.6,
             "projected": 10.71,
             "pro_team": "CLE"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 59.9,
-        "projected": 141.77,
+        "score": 60.5,
+        "projected": 138.41,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 0.9,
+            "points": 1.5,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 13.3,
+            "points": 14.78,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 57.74,
-        "projected": 140.5,
+        "projected": 139.14,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 1.9,
+            "points": 2.8,
             "projected": 12.66,
             "pro_team": "NO"
           },
@@ -474,7 +474,7 @@
           {
             "name": "Stefon Diggs",
             "slot": "BE",
-            "points": 0.0,
+            "points": 3.5,
             "projected": 11.18,
             "pro_team": "WSH"
           },
