@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 20:50 UTC",
+  "updated_utc": "2026-12-20 21:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 70.78,
-        "projected": 113.75,
+        "score": 71.18,
+        "projected": 112.27,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,7 +26,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 20.9,
+            "points": 21.3,
             "projected": 15.53,
             "pro_team": "TB"
           },
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 33.28,
-        "projected": 138.47,
+        "score": 31.28,
+        "projected": 135.87,
         "starters": [
           {
             "name": "Jayden Daniels",
             "slot": "QB",
-            "points": 15.78,
+            "points": 13.78,
             "projected": 18.89,
             "pro_team": "WSH"
           },
@@ -206,7 +206,7 @@
           {
             "name": "Cam Skattebo",
             "slot": "BE",
-            "points": 15.1,
+            "points": 19.2,
             "projected": 9.89,
             "pro_team": "NYG"
           },
@@ -260,13 +260,13 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 100.34,
-        "projected": 137.32,
+        "score": 100.38,
+        "projected": 132.56,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 16.14,
+            "points": 16.18,
             "projected": 21.88,
             "pro_team": "CIN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 67.74,
-        "projected": 135.53,
+        "projected": 134.41,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 14.1,
+            "points": 14.2,
             "projected": 12.66,
             "pro_team": "NO"
           },
