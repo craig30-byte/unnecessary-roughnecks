@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 00:40 UTC",
+  "updated_utc": "2026-12-20 00:50 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 36.38,
-        "projected": 145.46,
+        "projected": 145.47,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -41,7 +41,7 @@
             "name": "Carnell Tate",
             "slot": "WR",
             "points": 0,
-            "projected": 16.84,
+            "projected": 16.85,
             "pro_team": "TEN"
           },
           {
@@ -127,7 +127,7 @@
             "name": "Sean Tucker",
             "slot": "BE",
             "points": 0,
-            "projected": 14.25,
+            "projected": 15.38,
             "pro_team": "TB"
           }
         ],
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 17.5,
-        "projected": 141.89,
+        "projected": 141.4,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 33.2,
-        "projected": 130.69,
+        "projected": 130.6,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,13 +390,13 @@
       "right": {
         "name": "Golden Eagles",
         "score": 25.2,
-        "projected": 131.25,
+        "projected": 130.76,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
             "points": 0,
-            "projected": 16.79,
+            "projected": 16.8,
             "pro_team": "CHI"
           },
           {
