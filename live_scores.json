@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 20:20 UTC",
+  "updated_utc": "2026-12-20 20:23 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 68.38,
-        "projected": 121.08,
+        "projected": 116.87,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -27,7 +27,7 @@
             "name": "Sean Tucker",
             "slot": "RB",
             "points": 18.5,
-            "projected": 15.38,
+            "projected": 15.53,
             "pro_team": "TB"
           },
           {
@@ -41,7 +41,7 @@
             "name": "Carnell Tate",
             "slot": "WR",
             "points": 5.1,
-            "projected": 16.85,
+            "projected": 16.84,
             "pro_team": "TEN"
           },
           {
@@ -55,7 +55,7 @@
             "name": "Drake London",
             "slot": "FLX",
             "points": 0.0,
-            "projected": 15.06,
+            "projected": 14.98,
             "pro_team": "ATL"
           },
           {
@@ -66,11 +66,11 @@
             "pro_team": "KC"
           },
           {
-            "name": "Jason Sanders",
+            "name": "Brandon Aubrey",
             "slot": "K",
             "points": 0,
-            "projected": 13.2,
-            "pro_team": "NYJ"
+            "projected": 9.03,
+            "pro_team": "DAL"
           }
         ],
         "bench": [
@@ -92,15 +92,8 @@
             "name": "Bhayshul Tuten",
             "slot": "BE",
             "points": 10.0,
-            "projected": 14.7,
+            "projected": 14.71,
             "pro_team": "JAX"
-          },
-          {
-            "name": "Brandon Aubrey",
-            "slot": "BE",
-            "points": 0,
-            "projected": 9.03,
-            "pro_team": "DAL"
           },
           {
             "name": "Patrick Mahomes",
@@ -115,6 +108,13 @@
             "points": 0,
             "projected": 0.0,
             "pro_team": "LAR"
+          },
+          {
+            "name": "Jason Sanders",
+            "slot": "BE",
+            "points": 0,
+            "projected": 13.2,
+            "pro_team": "NYJ"
           },
           {
             "name": "Quinshon Judkins",
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 26.12,
-        "projected": 135.11,
+        "score": 26.88,
+        "projected": 135.15,
         "starters": [
           {
             "name": "Jayden Daniels",
             "slot": "QB",
-            "points": 8.62,
+            "points": 9.38,
             "projected": 18.89,
             "pro_team": "WSH"
           },
@@ -177,14 +177,14 @@
             "name": "Brock Bowers",
             "slot": "TE",
             "points": 0,
-            "projected": 13.44,
+            "projected": 13.39,
             "pro_team": "LV"
           },
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
             "points": 0,
-            "projected": 15.13,
+            "projected": 15.12,
             "pro_team": "LV"
           },
           {
@@ -221,7 +221,7 @@
             "name": "Rhamondre Stevenson",
             "slot": "BE",
             "points": 0,
-            "projected": 12.53,
+            "projected": 13.57,
             "pro_team": "NE"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 91.46,
-        "projected": 140.97,
+        "projected": 140.44,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -288,7 +288,7 @@
             "name": "George Pickens",
             "slot": "WR",
             "points": 0,
-            "projected": 13.98,
+            "projected": 14.09,
             "pro_team": "DAL"
           },
           {
@@ -373,7 +373,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 18.14,
+            "points": 18.38,
             "projected": 18.09,
             "pro_team": "TEN"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 66.74,
-        "projected": 138.26,
+        "projected": 138.36,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -424,7 +424,7 @@
             "name": "CeeDee Lamb",
             "slot": "WR",
             "points": 0,
-            "projected": 20.34,
+            "projected": 20.52,
             "pro_team": "DAL"
           },
           {
@@ -438,7 +438,7 @@
             "name": "Ashton Jeanty",
             "slot": "FLX",
             "points": 0,
-            "projected": 15.13,
+            "projected": 15.12,
             "pro_team": "LV"
           },
           {
@@ -489,7 +489,7 @@
             "name": "Hunter Henry",
             "slot": "BE",
             "points": 0,
-            "projected": 6.96,
+            "projected": 6.95,
             "pro_team": "NE"
           },
           {
