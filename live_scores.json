@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 22:30 UTC",
+  "updated_utc": "2026-12-20 22:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 71.18,
-        "projected": 107.26,
+        "score": 72.18,
+        "projected": 108.02,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -68,7 +68,7 @@
           {
             "name": "Brandon Aubrey",
             "slot": "K",
-            "points": 0.0,
+            "points": 1.0,
             "projected": 9.03,
             "pro_team": "DAL"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 87.98,
-        "projected": 149.93,
+        "score": 91.08,
+        "projected": 151.2,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -183,14 +183,14 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 6.7,
+            "points": 10.8,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 7.0,
+            "points": 6.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -248,7 +248,7 @@
           {
             "name": "Pat Bryant",
             "slot": "BE",
-            "points": 6.5,
+            "points": 15.9,
             "projected": 11.7,
             "pro_team": "DEN"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 117.58,
-        "projected": 132.74,
+        "projected": 132.32,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 83.64,
-        "projected": 126.24,
+        "score": 86.74,
+        "projected": 128.73,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -437,14 +437,14 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 6.7,
+            "points": 10.8,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 7.0,
+            "points": 6.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 8.0,
+            "points": 7.0,
             "projected": 5.38,
             "pro_team": "LAR"
           },
