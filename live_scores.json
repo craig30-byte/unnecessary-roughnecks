@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 20:00 UTC",
+  "updated_utc": "2026-12-20 20:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 64.68,
-        "projected": 120.99,
+        "score": 66.18,
+        "projected": 120.8,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -33,7 +33,7 @@
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 4.7,
+            "points": 6.2,
             "projected": 18.02,
             "pro_team": "GB"
           },
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 9.8,
+            "points": 10.0,
             "projected": 14.7,
             "pro_team": "JAX"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 28.12,
-        "projected": 138.86,
+        "projected": 137.77,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 80.76,
-        "projected": 140.23,
+        "score": 90.86,
+        "projected": 145.12,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 14.9,
+            "points": 23.4,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -308,7 +308,7 @@
           {
             "name": "DK Metcalf",
             "slot": "FLX",
-            "points": 5.2,
+            "points": 6.8,
             "projected": 11.47,
             "pro_team": "PIT"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 66.74,
-        "projected": 141.62,
+        "projected": 139.93,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "BE",
-            "points": 5.6,
+            "points": 7.9,
             "projected": 12.66,
             "pro_team": "NO"
           },
