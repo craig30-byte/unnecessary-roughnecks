@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 19:20 UTC",
+  "updated_utc": "2026-12-20 19:30 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 55.88,
-        "projected": 127.49,
+        "projected": 125.8,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -91,7 +91,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "BE",
-            "points": 3.3,
+            "points": 3.4,
             "projected": 14.7,
             "pro_team": "JAX"
           },
@@ -227,7 +227,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "BE",
-            "points": 0.0,
+            "points": 1.8,
             "projected": 12.46,
             "pro_team": "NYG"
           },
@@ -260,13 +260,13 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 72.94,
-        "projected": 138.98,
+        "score": 74.66,
+        "projected": 138.24,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 8.64,
+            "points": 10.36,
             "projected": 21.88,
             "pro_team": "CIN"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 57.74,
-        "projected": 136.0,
+        "score": 59.54,
+        "projected": 136.89,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -430,7 +430,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "TE",
-            "points": 0.0,
+            "points": 1.8,
             "projected": 12.46,
             "pro_team": "NYG"
           },
