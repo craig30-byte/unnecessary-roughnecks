@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 23:10 UTC",
+  "updated_utc": "2026-12-20 23:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 72.18,
-        "projected": 106.96,
+        "projected": 106.53,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -77,7 +77,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 10.6,
+            "points": 17.7,
             "projected": 13.26,
             "pro_team": "NYJ"
           },
@@ -112,7 +112,7 @@
           {
             "name": "Jason Sanders",
             "slot": "BE",
-            "points": 8.0,
+            "points": 9.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 106.58,
-        "projected": 159.89,
+        "score": 108.78,
+        "projected": 157.49,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -155,7 +155,7 @@
           {
             "name": "Jonah Coleman",
             "slot": "RB",
-            "points": 13.0,
+            "points": 14.2,
             "projected": 18.25,
             "pro_team": "DEN"
           },
@@ -197,7 +197,7 @@
           {
             "name": "Jason Sanders",
             "slot": "K",
-            "points": 8.0,
+            "points": 9.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           }
@@ -248,7 +248,7 @@
           {
             "name": "Pat Bryant",
             "slot": "BE",
-            "points": 15.9,
+            "points": 18.1,
             "projected": 11.7,
             "pro_team": "DEN"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 119.38,
-        "projected": 130.48,
+        "projected": 128.67,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 94.14,
-        "projected": 133.36,
+        "projected": 131.4,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -467,7 +467,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 4.46,
+            "points": 4.86,
             "projected": 15.63,
             "pro_team": "LAR"
           },
