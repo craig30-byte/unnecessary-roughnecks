@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 19:50 UTC",
+  "updated_utc": "2026-12-20 20:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 57.78,
-        "projected": 116.65,
+        "score": 64.68,
+        "projected": 120.99,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -26,7 +26,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 11.6,
+            "points": 18.5,
             "projected": 15.38,
             "pro_team": "TB"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 28.12,
-        "projected": 139.36,
+        "projected": 138.86,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -206,7 +206,7 @@
           {
             "name": "Cam Skattebo",
             "slot": "BE",
-            "points": 3.8,
+            "points": 10.3,
             "projected": 9.89,
             "pro_team": "NYG"
           },
@@ -227,7 +227,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "BE",
-            "points": 1.8,
+            "points": 4.0,
             "projected": 12.46,
             "pro_team": "NYG"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 79.46,
-        "projected": 141.76,
+        "score": 80.76,
+        "projected": 140.23,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -280,7 +280,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 13.6,
+            "points": 14.9,
             "projected": 21.97,
             "pro_team": "CAR"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 64.54,
-        "projected": 140.25,
+        "score": 66.74,
+        "projected": 141.62,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -430,7 +430,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "TE",
-            "points": 1.8,
+            "points": 4.0,
             "projected": 12.46,
             "pro_team": "NYG"
           },
