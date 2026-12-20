@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 21:40 UTC",
+  "updated_utc": "2026-12-20 21:50 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 71.18,
-        "projected": 110.3,
+        "projected": 109.61,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -112,7 +112,7 @@
           {
             "name": "Jason Sanders",
             "slot": "BE",
-            "points": 1.0,
+            "points": 4.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 52.98,
-        "projected": 134.68,
+        "score": 55.48,
+        "projected": 132.61,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -148,7 +148,7 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 6.1,
+            "points": 6.6,
             "projected": 19.46,
             "pro_team": "LAR"
           },
@@ -190,14 +190,14 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 11.0,
+            "points": 10.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
           {
             "name": "Jason Sanders",
             "slot": "K",
-            "points": 1.0,
+            "points": 4.0,
             "projected": 13.2,
             "pro_team": "NYJ"
           }
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 106.28,
-        "projected": 130.05,
+        "projected": 128.33,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 79.74,
-        "projected": 130.23,
+        "score": 78.74,
+        "projected": 127.53,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -444,7 +444,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 11.0,
+            "points": 10.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -467,7 +467,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 1.32,
+            "points": 1.68,
             "projected": 15.63,
             "pro_team": "LAR"
           },
@@ -502,7 +502,7 @@
           {
             "name": "Konata Mumpfield",
             "slot": "BE",
-            "points": 5.9,
+            "points": 6.0,
             "projected": 10.67,
             "pro_team": "LAR"
           }
