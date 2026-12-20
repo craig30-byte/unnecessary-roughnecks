@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 02:40 UTC",
+  "updated_utc": "2026-12-20 02:50 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 40.9,
-        "projected": 131.94,
+        "score": 44.1,
+        "projected": 135.02,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -294,7 +294,7 @@
           {
             "name": "Rome Odunze",
             "slot": "WR",
-            "points": 6.7,
+            "points": 9.9,
             "projected": 12.81,
             "pro_team": "CHI"
           },
@@ -389,13 +389,13 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 42.14,
-        "projected": 139.08,
+        "score": 43.74,
+        "projected": 140.52,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
-            "points": 16.94,
+            "points": 18.54,
             "projected": 16.8,
             "pro_team": "CHI"
           },
