@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 08:41 UTC",
+  "updated_utc": "2026-12-20 17:00 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -120,7 +120,7 @@
             "name": "Ollie Gordon II",
             "slot": "BE",
             "points": 0,
-            "projected": 13.58,
+            "projected": 0.0,
             "pro_team": "MIA"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 49.4,
-        "projected": 133.91,
+        "projected": 145.45,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -320,11 +320,11 @@
             "pro_team": "SEA"
           },
           {
-            "name": "Chris Boswell",
+            "name": "Spencer Shrader",
             "slot": "K",
             "points": 0,
-            "projected": 0.0,
-            "pro_team": "PIT"
+            "projected": 11.54,
+            "pro_team": "IND"
           }
         ],
         "bench": [
