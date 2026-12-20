@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 02:00 UTC",
+  "updated_utc": "2026-12-20 02:10 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 40.9,
-        "projected": 135.43,
+        "projected": 134.47,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -359,7 +359,7 @@
           {
             "name": "Kyle Monangai",
             "slot": "BE",
-            "points": 10.9,
+            "points": 11.3,
             "projected": 9.61,
             "pro_team": "CHI"
           },
@@ -389,13 +389,13 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 38.08,
-        "projected": 139.6,
+        "score": 38.44,
+        "projected": 138.7,
         "starters": [
           {
             "name": "Caleb Williams",
             "slot": "QB",
-            "points": 12.88,
+            "points": 13.24,
             "projected": 16.8,
             "pro_team": "CHI"
           },
