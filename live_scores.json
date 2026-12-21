@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 01:40 UTC",
+  "updated_utc": "2026-12-21 01:50 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 81.58,
-        "projected": 109.2,
+        "score": 82.38,
+        "projected": 108.06,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -19,7 +19,7 @@
           {
             "name": "Jahmyr Gibbs",
             "slot": "RB",
-            "points": 4.4,
+            "points": 5.2,
             "projected": 22.92,
             "pro_team": "DET"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 132.08,
-        "projected": 146.85,
+        "projected": 145.36,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -241,7 +241,7 @@
           {
             "name": "Jared Goff",
             "slot": "BE",
-            "points": 1.4,
+            "points": 2.6,
             "projected": 15.0,
             "pro_team": "DET"
           },
