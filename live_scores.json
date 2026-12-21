@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 01:30 UTC",
+  "updated_utc": "2026-12-21 01:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 81.58,
-        "projected": 110.66,
+        "projected": 109.2,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 132.08,
-        "projected": 147.97,
+        "projected": 146.85,
         "starters": [
           {
             "name": "Jayden Daniels",
