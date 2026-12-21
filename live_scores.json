@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 00:10 UTC",
+  "updated_utc": "2026-12-21 00:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 77.18,
-        "projected": 108.9,
+        "projected": 108.44,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 120.58,
-        "projected": 143.82,
+        "score": 125.78,
+        "projected": 144.58,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -148,14 +148,14 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 21.9,
+            "points": 23.5,
             "projected": 19.46,
             "pro_team": "LAR"
           },
           {
             "name": "Jonah Coleman",
             "slot": "RB",
-            "points": 16.1,
+            "points": 18.2,
             "projected": 18.25,
             "pro_team": "DEN"
           },
@@ -176,7 +176,7 @@
           {
             "name": "Brock Bowers",
             "slot": "TE",
-            "points": 16.8,
+            "points": 18.3,
             "projected": 13.39,
             "pro_team": "LV"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Jessica's Scary Team",
         "score": 133.38,
-        "projected": 134.42,
+        "projected": 133.38,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 97.34,
-        "projected": 122.66,
+        "projected": 120.4,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -467,7 +467,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 14.9,
+            "points": 15.0,
             "projected": 15.63,
             "pro_team": "LAR"
           },
