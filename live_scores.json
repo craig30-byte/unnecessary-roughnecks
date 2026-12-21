@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 03:50 UTC",
+  "updated_utc": "2026-12-21 04:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 106.68,
-        "projected": 118.82,
+        "projected": 116.33,
         "starters": [
           {
             "name": "Brock Purdy",
