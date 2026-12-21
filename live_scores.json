@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 04:10 UTC",
+  "updated_utc": "2026-12-21 04:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 106.98,
-        "projected": 116.05,
+        "score": 107.38,
+        "projected": 115.72,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -19,7 +19,7 @@
           {
             "name": "Jahmyr Gibbs",
             "slot": "RB",
-            "points": 29.8,
+            "points": 30.2,
             "projected": 22.92,
             "pro_team": "DET"
           },
@@ -241,7 +241,7 @@
           {
             "name": "Jared Goff",
             "slot": "BE",
-            "points": 6.68,
+            "points": 6.58,
             "projected": 15.0,
             "pro_team": "DET"
           },
