@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-20 23:50 UTC",
+  "updated_utc": "2026-12-21 00:00 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 73.18,
-        "projected": 106.08,
+        "projected": 105.23,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 113.58,
-        "projected": 147.38,
+        "score": 118.08,
+        "projected": 145.88,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -148,14 +148,14 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 18.2,
+            "points": 20.8,
             "projected": 19.46,
             "pro_team": "LAR"
           },
           {
             "name": "Jonah Coleman",
             "slot": "RB",
-            "points": 14.2,
+            "points": 16.1,
             "projected": 18.25,
             "pro_team": "DEN"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 128.38,
-        "projected": 132.87,
+        "score": 129.88,
+        "projected": 132.08,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -301,7 +301,7 @@
           {
             "name": "Trey McBride",
             "slot": "TE",
-            "points": 9.9,
+            "points": 11.4,
             "projected": 15.21,
             "pro_team": "ARI"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 94.04,
-        "projected": 124.71,
+        "projected": 121.45,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -467,7 +467,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 9.7,
+            "points": 14.9,
             "projected": 15.63,
             "pro_team": "LAR"
           },
@@ -502,7 +502,7 @@
           {
             "name": "Konata Mumpfield",
             "slot": "BE",
-            "points": 9.2,
+            "points": 16.9,
             "projected": 10.67,
             "pro_team": "LAR"
           }
