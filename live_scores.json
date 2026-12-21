@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 02:00 UTC",
+  "updated_utc": "2026-12-21 02:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 89.78,
-        "projected": 114.41,
+        "projected": 114.0,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 133.88,
-        "projected": 146.36,
+        "score": 135.78,
+        "projected": 147.94,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -169,7 +169,7 @@
           {
             "name": "Amon-Ra St. Brown",
             "slot": "WR",
-            "points": 4.5,
+            "points": 6.4,
             "projected": 17.55,
             "pro_team": "DET"
           },
@@ -241,7 +241,7 @@
           {
             "name": "Jared Goff",
             "slot": "BE",
-            "points": 3.32,
+            "points": 3.68,
             "projected": 15.0,
             "pro_team": "DET"
           },
