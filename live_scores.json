@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-21 00:00 UTC",
+  "updated_utc": "2026-12-21 00:10 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 73.18,
-        "projected": 105.23,
+        "score": 77.18,
+        "projected": 108.9,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -68,7 +68,7 @@
           {
             "name": "Brandon Aubrey",
             "slot": "K",
-            "points": 2.0,
+            "points": 6.0,
             "projected": 9.03,
             "pro_team": "DAL"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 118.08,
-        "projected": 145.88,
+        "score": 120.58,
+        "projected": 143.82,
         "starters": [
           {
             "name": "Jayden Daniels",
@@ -148,7 +148,7 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 20.8,
+            "points": 21.9,
             "projected": 19.46,
             "pro_team": "LAR"
           },
@@ -183,14 +183,14 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 22.1,
+            "points": 22.5,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 2.0,
+            "points": 3.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
@@ -260,8 +260,8 @@
       "id": "SF2",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 129.88,
-        "projected": 132.08,
+        "score": 133.38,
+        "projected": 134.42,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -287,7 +287,7 @@
           {
             "name": "George Pickens",
             "slot": "WR",
-            "points": 12.2,
+            "points": 14.0,
             "projected": 14.09,
             "pro_team": "DAL"
           },
@@ -301,7 +301,7 @@
           {
             "name": "Trey McBride",
             "slot": "TE",
-            "points": 11.4,
+            "points": 13.1,
             "projected": 15.21,
             "pro_team": "ARI"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 94.04,
-        "projected": 121.45,
+        "score": 97.34,
+        "projected": 122.66,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -423,7 +423,7 @@
           {
             "name": "CeeDee Lamb",
             "slot": "WR",
-            "points": 2.2,
+            "points": 4.1,
             "projected": 20.52,
             "pro_team": "DAL"
           },
@@ -437,14 +437,14 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 22.1,
+            "points": 22.5,
             "projected": 15.12,
             "pro_team": "LV"
           },
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 2.0,
+            "points": 3.0,
             "projected": 7.58,
             "pro_team": "DEN"
           },
