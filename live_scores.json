@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-22 04:10 UTC",
+  "updated_utc": "2026-12-22 04:20 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 114.38,
-        "projected": 114.41,
+        "score": 113.38,
+        "projected": 113.39,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -61,7 +61,7 @@
           {
             "name": "Chiefs D/ST",
             "slot": "D/ST",
-            "points": 7.0,
+            "points": 6.0,
             "projected": 8.34,
             "pro_team": "KC"
           },
@@ -220,7 +220,7 @@
           {
             "name": "Rhamondre Stevenson",
             "slot": "BE",
-            "points": 15.4,
+            "points": 16.4,
             "projected": 13.57,
             "pro_team": "NE"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 124.14,
-        "projected": 124.65,
+        "projected": 124.19,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -488,7 +488,7 @@
           {
             "name": "Hunter Henry",
             "slot": "BE",
-            "points": 7.1,
+            "points": 15.0,
             "projected": 6.95,
             "pro_team": "NE"
           },
