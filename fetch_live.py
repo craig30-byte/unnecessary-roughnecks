@@ -4,15 +4,15 @@ from espn_api.football import League
 
 # --- PLAYOFF CONFIGURATION ---
 YEAR = 2026
-CURRENT_WEEK = 15  # Change to 15 for Semis, 16 for Finals
+CURRENT_WEEK = 16  # Finals Week
 
 PERMIAN_ID = 2005726917
 POWDER_ID = 1251168238
 
-# Cross-division matchups: (Label, Left Team Name, Left Div, Right Team Name, Right Div)
+# Finals matchups: (Label, Left Team Name, Left Div, Right Team Name, Right Div)
 MATCHUPS = [
-    ("SF1", "Dylan's Team", "Permian", "Ledger Legends", "Powder River"),
-    ("SF2", "Jessica's Scary Team", "Powder River", "Golden Eagles", "Permian"),
+    ("CHAMP", "Jessica's Scary Team", "Powder River", "Ledger Legends", "Powder River"),
+    ("3RD", "Dylan's Team", "Permian", "Golden Eagles", "Permian"),
 ]
 
 SLOT_ORDER = ["QB", "RB", "WR", "TE", "FLX", "D/ST", "K"]
