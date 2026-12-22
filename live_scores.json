@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-22 01:20 UTC",
+  "updated_utc": "2026-12-22 01:30 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 117.38,
-        "projected": 115.76,
+        "score": 115.38,
+        "projected": 115.68,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -61,7 +61,7 @@
           {
             "name": "Chiefs D/ST",
             "slot": "D/ST",
-            "points": 10.0,
+            "points": 8.0,
             "projected": 8.34,
             "pro_team": "KC"
           },
@@ -98,7 +98,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 0.24,
+            "points": 0.76,
             "projected": 18.19,
             "pro_team": "KC"
           },
@@ -220,7 +220,7 @@
           {
             "name": "Rhamondre Stevenson",
             "slot": "BE",
-            "points": 0.0,
+            "points": 1.0,
             "projected": 13.57,
             "pro_team": "NE"
           },
@@ -352,7 +352,7 @@
           {
             "name": "Travis Kelce",
             "slot": "BE",
-            "points": 1.6,
+            "points": 3.9,
             "projected": 11.58,
             "pro_team": "KC"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 99.04,
-        "projected": 121.11,
+        "score": 99.54,
+        "projected": 119.74,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": -0.3,
+            "points": 0.2,
             "projected": 22.58,
             "pro_team": "KC"
           },
@@ -488,7 +488,7 @@
           {
             "name": "Hunter Henry",
             "slot": "BE",
-            "points": 0.0,
+            "points": 2.0,
             "projected": 6.95,
             "pro_team": "NE"
           },
