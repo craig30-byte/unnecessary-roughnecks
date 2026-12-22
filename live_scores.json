@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-22 01:30 UTC",
+  "updated_utc": "2026-12-22 01:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
-        "score": 115.38,
-        "projected": 115.68,
+        "score": 117.38,
+        "projected": 116.02,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -61,7 +61,7 @@
           {
             "name": "Chiefs D/ST",
             "slot": "D/ST",
-            "points": 8.0,
+            "points": 10.0,
             "projected": 8.34,
             "pro_team": "KC"
           },
@@ -98,7 +98,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 0.76,
+            "points": 1.06,
             "projected": 18.19,
             "pro_team": "KC"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 99.54,
-        "projected": 119.74,
+        "score": 107.14,
+        "projected": 125.63,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 0.2,
+            "points": 7.8,
             "projected": 22.58,
             "pro_team": "KC"
           },
