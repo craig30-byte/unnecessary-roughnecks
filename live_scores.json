@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-22 02:40 UTC",
+  "updated_utc": "2026-12-22 02:50 UTC",
   "matchups": [
     {
       "id": "SF1",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 118.74,
-        "projected": 130.04,
+        "projected": 130.03,
         "starters": [
           {
             "name": "Caleb Williams",
