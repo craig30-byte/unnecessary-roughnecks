@@ -1,13 +1,13 @@
 {
   "week": 15,
-  "updated_utc": "2026-12-22 03:30 UTC",
+  "updated_utc": "2026-12-22 03:40 UTC",
   "matchups": [
     {
       "id": "SF1",
       "left": {
         "name": "Dylan's Team",
         "score": 117.38,
-        "projected": 116.94,
+        "projected": 117.05,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -98,7 +98,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 3.74,
+            "points": 4.02,
             "projected": 18.19,
             "pro_team": "KC"
           },
@@ -220,7 +220,7 @@
           {
             "name": "Rhamondre Stevenson",
             "slot": "BE",
-            "points": 11.9,
+            "points": 12.2,
             "projected": 13.57,
             "pro_team": "NE"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 122.14,
-        "projected": 128.12,
+        "score": 122.64,
+        "projected": 127.1,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 22.8,
+            "points": 23.3,
             "projected": 22.58,
             "pro_team": "KC"
           },
