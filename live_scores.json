@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 01:40 UTC",
+  "updated_utc": "2026-12-25 01:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 0.0,
-        "projected": 141.8,
+        "projected": 145.62,
         "starters": [
           {
             "name": "Jared Goff",
@@ -188,11 +188,11 @@
             "pro_team": "LV"
           },
           {
-            "name": "Broncos D/ST",
+            "name": "Saints D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 4.04,
-            "pro_team": "DEN"
+            "projected": 7.86,
+            "pro_team": "NO"
           },
           {
             "name": "Jason Sanders",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 0.0,
-        "projected": 143.25,
+        "projected": 142.5,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 1.0,
-        "projected": 139.12,
+        "projected": 138.65,
         "starters": [
           {
             "name": "Caleb Williams",
