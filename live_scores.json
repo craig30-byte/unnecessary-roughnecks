@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 03:30 UTC",
+  "updated_utc": "2026-12-25 03:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 1.9,
-        "projected": 136.88,
+        "projected": 136.3,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 4.0,
-        "projected": 136.96,
+        "score": 3.0,
+        "projected": 135.6,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -451,7 +451,7 @@
           {
             "name": "Ka'imi Fairbairn",
             "slot": "K",
-            "points": 4.0,
+            "points": 3.0,
             "projected": 9.41,
             "pro_team": "HOU"
           }
