@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 00:10 UTC",
+  "updated_utc": "2026-12-25 00:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 0.0,
-        "projected": 132.36,
+        "projected": 132.42,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -27,7 +27,7 @@
             "name": "Chuba Hubbard",
             "slot": "RB",
             "points": 0,
-            "projected": 18.89,
+            "projected": 18.9,
             "pro_team": "CAR"
           },
           {
@@ -55,14 +55,14 @@
             "name": "Omarion Hampton",
             "slot": "FLX",
             "points": 0,
-            "projected": 15.34,
+            "projected": 15.35,
             "pro_team": "LAC"
           },
           {
             "name": "Seahawks D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 7.03,
+            "projected": 7.06,
             "pro_team": "SEA"
           },
           {
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 0.0,
-        "projected": 140.46,
+        "projected": 141.8,
         "starters": [
           {
             "name": "Jared Goff",
@@ -149,7 +149,7 @@
             "name": "Rhamondre Stevenson",
             "slot": "RB",
             "points": 0,
-            "projected": 15.76,
+            "projected": 17.07,
             "pro_team": "NE"
           },
           {
@@ -191,7 +191,7 @@
             "name": "Broncos D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 4.01,
+            "projected": 4.04,
             "pro_team": "DEN"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 0.0,
-        "projected": 146.26,
+        "projected": 146.27,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -295,7 +295,7 @@
             "name": "Matthew Golden",
             "slot": "WR",
             "points": 0,
-            "projected": 16.51,
+            "projected": 16.52,
             "pro_team": "GB"
           },
           {
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 0.0,
-        "projected": 139.97,
+        "projected": 140.0,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -445,7 +445,7 @@
             "name": "Broncos D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 4.01,
+            "projected": 4.04,
             "pro_team": "DEN"
           },
           {
@@ -461,7 +461,7 @@
             "name": "Matthew Stafford",
             "slot": "BE",
             "points": 0,
-            "projected": 10.56,
+            "projected": 10.52,
             "pro_team": "LAR"
           },
           {
