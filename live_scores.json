@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 22:40 UTC",
+  "updated_utc": "2026-12-25 22:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -234,7 +234,7 @@
           {
             "name": "Jonah Coleman",
             "slot": "BE",
-            "points": 4.2,
+            "points": 4.4,
             "projected": 14.78,
             "pro_team": "DEN"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 19.4,
-        "projected": 124.01,
+        "score": 18.4,
+        "projected": 123.72,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -444,7 +444,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 8.0,
+            "points": 7.0,
             "projected": 4.04,
             "pro_team": "DEN"
           },
