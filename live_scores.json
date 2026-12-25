@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 18:30 UTC",
+  "updated_utc": "2026-12-25 18:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 7.1,
-        "projected": 137.12,
+        "projected": 136.41,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 7.4,
-        "projected": 135.4,
+        "score": 9.6,
+        "projected": 136.66,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -294,8 +294,8 @@
           {
             "name": "Matthew Golden",
             "slot": "WR",
-            "points": 0.0,
-            "projected": 16.52,
+            "points": 2.2,
+            "projected": 16.51,
             "pro_team": "GB"
           },
           {
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 9.9,
-        "projected": 136.71,
+        "projected": 135.59,
         "starters": [
           {
             "name": "Caleb Williams",
