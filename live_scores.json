@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 23:20 UTC",
+  "updated_utc": "2026-12-25 23:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 19.4,
-        "projected": 124.32,
+        "score": 20.4,
+        "projected": 125.12,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -444,7 +444,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 8.0,
+            "points": 9.0,
             "projected": 4.04,
             "pro_team": "DEN"
           },
