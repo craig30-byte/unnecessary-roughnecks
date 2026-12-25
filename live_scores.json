@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-25 02:00 UTC",
+  "updated_utc": "2026-12-25 02:10 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 0.0,
-        "projected": 141.42,
+        "score": 1.9,
+        "projected": 142.42,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -287,7 +287,7 @@
           {
             "name": "DeVonta Smith",
             "slot": "WR",
-            "points": 0.0,
+            "points": 1.9,
             "projected": 15.09,
             "pro_team": "PHI"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 1.0,
-        "projected": 137.98,
+        "projected": 137.42,
         "starters": [
           {
             "name": "Caleb Williams",
