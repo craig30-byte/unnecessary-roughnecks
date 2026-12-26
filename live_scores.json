@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 03:30 UTC",
+  "updated_utc": "2026-12-26 03:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 17.6,
-        "projected": 131.17,
+        "projected": 131.22,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 26.4,
-        "projected": 144.68,
+        "score": 38.0,
+        "projected": 154.29,
         "starters": [
           {
             "name": "Jared Goff",
@@ -155,14 +155,14 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 13.8,
+            "points": 15.5,
             "projected": 16.36,
             "pro_team": "LAR"
           },
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 12.6,
+            "points": 22.5,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 31.0,
-        "projected": 122.93,
+        "score": 40.9,
+        "projected": 131.74,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -416,7 +416,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 12.6,
+            "points": 22.5,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -460,7 +460,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 2.72,
+            "points": 3.2,
             "projected": 10.52,
             "pro_team": "LAR"
           },
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 6.0,
+            "points": 4.0,
             "projected": 6.83,
             "pro_team": "LAR"
           },
