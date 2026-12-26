@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 03:20 UTC",
+  "updated_utc": "2026-12-26 03:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 17.6,
-        "projected": 131.12,
+        "projected": 131.17,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 24.5,
-        "projected": 144.82,
+        "score": 26.4,
+        "projected": 144.68,
         "starters": [
           {
             "name": "Jared Goff",
@@ -155,14 +155,14 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 12.7,
+            "points": 13.8,
             "projected": 16.36,
             "pro_team": "LAR"
           },
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 11.8,
+            "points": 12.6,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 30.2,
-        "projected": 123.25,
+        "score": 31.0,
+        "projected": 122.93,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -416,7 +416,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 11.8,
+            "points": 12.6,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -460,7 +460,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 2.4,
+            "points": 2.72,
             "projected": 10.52,
             "pro_team": "LAR"
           },
