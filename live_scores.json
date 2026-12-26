@@ -1,19 +1,19 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 22:20 UTC",
+  "updated_utc": "2026-12-26 22:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 24.68,
-        "projected": 131.17,
+        "score": 25.72,
+        "projected": 130.55,
         "starters": [
           {
             "name": "Joe Burrow",
             "slot": "QB",
-            "points": 6.08,
-            "projected": 19.24,
+            "points": 7.12,
+            "projected": 19.25,
             "pro_team": "CIN"
           },
           {
@@ -27,7 +27,7 @@
             "name": "Chuba Hubbard",
             "slot": "RB",
             "points": 0,
-            "projected": 19.48,
+            "projected": 19.49,
             "pro_team": "CAR"
           },
           {
@@ -136,13 +136,13 @@
       "right": {
         "name": "Ledger Legends",
         "score": 42.7,
-        "projected": 152.56,
+        "projected": 152.62,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
             "points": 0,
-            "projected": 17.48,
+            "projected": 17.55,
             "pro_team": "DET"
           },
           {
@@ -170,7 +170,7 @@
             "name": "Amon-Ra St. Brown",
             "slot": "WR",
             "points": 0,
-            "projected": 18.6,
+            "projected": 18.59,
             "pro_team": "DET"
           },
           {
@@ -207,7 +207,7 @@
             "name": "Cam Skattebo",
             "slot": "BE",
             "points": 0,
-            "projected": 9.9,
+            "projected": 10.04,
             "pro_team": "NYG"
           },
           {
@@ -221,7 +221,7 @@
             "name": "Isaiah Likely",
             "slot": "BE",
             "points": 0,
-            "projected": 13.94,
+            "projected": 13.89,
             "pro_team": "NYG"
           },
           {
@@ -274,7 +274,7 @@
             "name": "Jahmyr Gibbs",
             "slot": "RB",
             "points": 0,
-            "projected": 26.49,
+            "projected": 26.48,
             "pro_team": "DET"
           },
           {
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 45.6,
-        "projected": 132.57,
+        "projected": 132.52,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -431,7 +431,7 @@
             "name": "Isaiah Likely",
             "slot": "TE",
             "points": 0,
-            "projected": 13.94,
+            "projected": 13.89,
             "pro_team": "NYG"
           },
           {
