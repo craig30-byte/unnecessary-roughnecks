@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 03:10 UTC",
+  "updated_utc": "2026-12-26 03:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 17.6,
-        "projected": 131.03,
+        "projected": 131.12,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 21.6,
-        "projected": 145.3,
+        "score": 24.5,
+        "projected": 144.82,
         "starters": [
           {
             "name": "Jared Goff",
@@ -162,7 +162,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 8.9,
+            "points": 11.8,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 27.3,
-        "projected": 122.21,
+        "score": 30.2,
+        "projected": 123.25,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -416,7 +416,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 8.9,
+            "points": 11.8,
             "projected": 19.95,
             "pro_team": "SEA"
           },
