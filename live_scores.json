@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 05:50 UTC",
+  "updated_utc": "2026-12-26 17:00 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -48,7 +48,7 @@
             "name": "Trey McBride",
             "slot": "TE",
             "points": 0,
-            "projected": 14.65,
+            "projected": 14.64,
             "pro_team": "ARI"
           },
           {
@@ -99,7 +99,7 @@
             "name": "DK Metcalf",
             "slot": "BE",
             "points": 0,
-            "projected": 10.73,
+            "projected": 10.72,
             "pro_team": "PIT"
           },
           {
@@ -120,14 +120,14 @@
             "name": "Jakobi Meyers",
             "slot": "BE",
             "points": 0,
-            "projected": 11.53,
+            "projected": 11.54,
             "pro_team": "JAX"
           },
           {
             "name": "Cam Ward",
             "slot": "BE",
             "points": 0,
-            "projected": 20.84,
+            "projected": 20.79,
             "pro_team": "TEN"
           }
         ],
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 42.7,
-        "projected": 151.9,
+        "projected": 152.56,
         "starters": [
           {
             "name": "Jared Goff",
@@ -149,7 +149,7 @@
             "name": "Ashton Jeanty",
             "slot": "RB",
             "points": 0,
-            "projected": 18.95,
+            "projected": 18.98,
             "pro_team": "LV"
           },
           {
@@ -177,7 +177,7 @@
             "name": "Brock Bowers",
             "slot": "TE",
             "points": 0,
-            "projected": 16.7,
+            "projected": 17.37,
             "pro_team": "LV"
           },
           {
@@ -191,7 +191,7 @@
             "name": "Saints D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 7.77,
+            "projected": 7.74,
             "pro_team": "NO"
           },
           {
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 23.9,
-        "projected": 139.3,
+        "projected": 139.26,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -316,7 +316,7 @@
             "name": "Saints D/ST",
             "slot": "D/ST",
             "points": 0,
-            "projected": 7.77,
+            "projected": 7.74,
             "pro_team": "NO"
           },
           {
@@ -353,7 +353,7 @@
             "name": "Patrick Mahomes",
             "slot": "BE",
             "points": 0,
-            "projected": 14.94,
+            "projected": 14.95,
             "pro_team": "KC"
           },
           {
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 45.6,
-        "projected": 132.55,
+        "projected": 132.57,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -438,7 +438,7 @@
             "name": "Ashton Jeanty",
             "slot": "FLX",
             "points": 0,
-            "projected": 18.95,
+            "projected": 18.98,
             "pro_team": "LV"
           },
           {
@@ -496,7 +496,7 @@
             "name": "Rams D/ST",
             "slot": "BE",
             "points": 1.0,
-            "projected": 6.83,
+            "projected": 6.91,
             "pro_team": "LAR"
           },
           {
