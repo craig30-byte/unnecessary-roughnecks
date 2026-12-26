@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 01:20 UTC",
+  "updated_utc": "2026-12-26 01:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 19.6,
-        "projected": 130.57,
+        "score": 17.6,
+        "projected": 130.58,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -61,7 +61,7 @@
           {
             "name": "Seahawks D/ST",
             "slot": "D/ST",
-            "points": 10.0,
+            "points": 8.0,
             "projected": 7.06,
             "pro_team": "SEA"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 2.3,
-        "projected": 146.55,
+        "score": 9.5,
+        "projected": 150.79,
         "starters": [
           {
             "name": "Jared Goff",
@@ -155,7 +155,7 @@
           {
             "name": "Blake Corum",
             "slot": "RB",
-            "points": 2.3,
+            "points": 9.5,
             "projected": 16.36,
             "pro_team": "LAR"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 18.4,
-        "projected": 124.6,
+        "projected": 122.98,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 0.36,
+            "points": 1.2,
             "projected": 10.52,
             "pro_team": "LAR"
           },
@@ -502,7 +502,7 @@
           {
             "name": "Konata Mumpfield",
             "slot": "BE",
-            "points": 1.5,
+            "points": 3.0,
             "projected": 9.01,
             "pro_team": "LAR"
           }
