@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 03:40 UTC",
+  "updated_utc": "2026-12-26 03:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 17.6,
-        "projected": 131.22,
+        "projected": 131.27,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 38.0,
-        "projected": 154.29,
+        "projected": 152.45,
         "starters": [
           {
             "name": "Jared Goff",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 40.9,
-        "projected": 131.74,
+        "projected": 130.73,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -460,7 +460,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 3.2,
+            "points": 3.72,
             "projected": 10.52,
             "pro_team": "LAR"
           },
@@ -502,7 +502,7 @@
           {
             "name": "Konata Mumpfield",
             "slot": "BE",
-            "points": 9.6,
+            "points": 11.9,
             "projected": 9.01,
             "pro_team": "LAR"
           }
