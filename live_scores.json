@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 22:30 UTC",
+  "updated_utc": "2026-12-26 22:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 25.72,
-        "projected": 130.55,
+        "projected": 130.35,
         "starters": [
           {
             "name": "Joe Burrow",
