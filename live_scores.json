@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 03:50 UTC",
+  "updated_utc": "2026-12-26 04:00 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 17.6,
-        "projected": 131.27,
+        "score": 18.6,
+        "projected": 132.3,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -61,7 +61,7 @@
           {
             "name": "Seahawks D/ST",
             "slot": "D/ST",
-            "points": 8.0,
+            "points": 9.0,
             "projected": 7.06,
             "pro_team": "SEA"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 38.0,
-        "projected": 152.45,
+        "score": 42.7,
+        "projected": 153.81,
         "starters": [
           {
             "name": "Jared Goff",
@@ -162,7 +162,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 22.5,
+            "points": 27.2,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 40.9,
-        "projected": 130.73,
+        "score": 45.6,
+        "projected": 133.59,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -416,7 +416,7 @@
           {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
-            "points": 22.5,
+            "points": 27.2,
             "projected": 19.95,
             "pro_team": "SEA"
           },
@@ -460,7 +460,7 @@
           {
             "name": "Matthew Stafford",
             "slot": "BE",
-            "points": 3.72,
+            "points": 2.08,
             "projected": 10.52,
             "pro_team": "LAR"
           },
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 4.0,
+            "points": 2.0,
             "projected": 6.83,
             "pro_team": "LAR"
           },
