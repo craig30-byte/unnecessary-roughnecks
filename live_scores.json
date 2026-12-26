@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 00:40 UTC",
+  "updated_utc": "2026-12-26 00:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -248,7 +248,7 @@
           {
             "name": "Pat Bryant",
             "slot": "BE",
-            "points": 24.1,
+            "points": 27.1,
             "projected": 12.71,
             "pro_team": "DEN"
           }
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 20.4,
-        "projected": 127.17,
+        "score": 18.4,
+        "projected": 125.3,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -444,7 +444,7 @@
           {
             "name": "Broncos D/ST",
             "slot": "D/ST",
-            "points": 9.0,
+            "points": 7.0,
             "projected": 4.04,
             "pro_team": "DEN"
           },
