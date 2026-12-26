@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 00:50 UTC",
+  "updated_utc": "2026-12-26 01:00 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -239,18 +239,18 @@
             "pro_team": "DEN"
           },
           {
-            "name": "Jayden Daniels",
-            "slot": "BE",
-            "points": 0,
-            "projected": 13.68,
-            "pro_team": "WSH"
-          },
-          {
             "name": "Pat Bryant",
             "slot": "BE",
             "points": 27.1,
             "projected": 12.71,
             "pro_team": "DEN"
+          },
+          {
+            "name": "Elic Ayomanor",
+            "slot": "BE",
+            "points": 0,
+            "projected": 11.96,
+            "pro_team": "TEN"
           }
         ],
         "division": "Powder River"
