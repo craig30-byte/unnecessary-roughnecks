@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 01:40 UTC",
+  "updated_utc": "2026-12-26 01:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 17.6,
-        "projected": 130.64,
+        "projected": 130.7,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 12.3,
-        "projected": 151.27,
+        "projected": 149.06,
         "starters": [
           {
             "name": "Jared Goff",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 21.2,
-        "projected": 124.51,
+        "projected": 123.29,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -495,7 +495,7 @@
           {
             "name": "Rams D/ST",
             "slot": "BE",
-            "points": 10.0,
+            "points": 9.0,
             "projected": 6.83,
             "pro_team": "LAR"
           },
