@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-26 04:20 UTC",
+  "updated_utc": "2026-12-26 04:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -146,11 +146,11 @@
             "pro_team": "DET"
           },
           {
-            "name": "Rhamondre Stevenson",
+            "name": "Ashton Jeanty",
             "slot": "RB",
             "points": 0,
-            "projected": 17.04,
-            "pro_team": "NE"
+            "projected": 18.95,
+            "pro_team": "LV"
           },
           {
             "name": "Blake Corum",
@@ -181,11 +181,11 @@
             "pro_team": "LV"
           },
           {
-            "name": "Ashton Jeanty",
+            "name": "Rhamondre Stevenson",
             "slot": "FLX",
             "points": 0,
-            "projected": 18.95,
-            "pro_team": "LV"
+            "projected": 17.04,
+            "pro_team": "NE"
           },
           {
             "name": "Saints D/ST",
