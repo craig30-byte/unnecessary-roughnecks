@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 22:50 UTC",
+  "updated_utc": "2026-12-27 23:00 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 83.38,
-        "projected": 112.2,
+        "score": 86.38,
+        "projected": 113.07,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -68,7 +68,7 @@
           {
             "name": "Matt Gay",
             "slot": "K",
-            "points": 7.0,
+            "points": 10.0,
             "projected": 10.78,
             "pro_team": "LV"
           }
@@ -105,7 +105,7 @@
           {
             "name": "Travis Kelce",
             "slot": "BE",
-            "points": 10.2,
+            "points": 12.0,
             "projected": 12.0,
             "pro_team": "KC"
           },
@@ -126,7 +126,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 2.44,
+            "points": 2.76,
             "projected": 20.79,
             "pro_team": "TEN"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 106.5,
-        "projected": 144.3,
+        "score": 108.2,
+        "projected": 143.96,
         "starters": [
           {
             "name": "Jared Goff",
@@ -148,7 +148,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "RB",
-            "points": 20.9,
+            "points": 22.6,
             "projected": 18.98,
             "pro_team": "LV"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 72.62,
-        "projected": 133.53,
+        "projected": 130.76,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -352,7 +352,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 4.1,
+            "points": 6.14,
             "projected": 14.95,
             "pro_team": "KC"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 75.4,
-        "projected": 126.61,
+        "score": 82.6,
+        "projected": 131.34,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 2.2,
+            "points": 7.7,
             "projected": 19.52,
             "pro_team": "KC"
           },
@@ -437,7 +437,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 20.9,
+            "points": 22.6,
             "projected": 18.98,
             "pro_team": "LV"
           },
