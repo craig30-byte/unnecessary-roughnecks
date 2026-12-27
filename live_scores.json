@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 01:10 UTC",
+  "updated_utc": "2026-12-27 01:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -467,7 +467,7 @@
           {
             "name": "Stefon Diggs",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 10.42,
             "pro_team": "WSH"
           },
