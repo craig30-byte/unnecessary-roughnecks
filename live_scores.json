@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 18:30 UTC",
+  "updated_utc": "2026-12-27 18:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 43.78,
-        "projected": 128.1,
+        "score": 43.68,
+        "projected": 125.79,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -54,7 +54,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "FLX",
-            "points": 2.5,
+            "points": 2.4,
             "projected": 14.11,
             "pro_team": "LAC"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 55.2,
-        "projected": 143.32,
+        "score": 57.2,
+        "projected": 141.84,
         "starters": [
           {
             "name": "Jared Goff",
@@ -190,7 +190,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 9.0,
+            "points": 11.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -234,7 +234,7 @@
           {
             "name": "Denzel Boston",
             "slot": "BE",
-            "points": 2.1,
+            "points": 7.0,
             "projected": 11.58,
             "pro_team": "CLE"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 37.6,
-        "projected": 136.98,
+        "score": 39.8,
+        "projected": 135.61,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 3.7,
+            "points": 3.9,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -315,7 +315,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 9.0,
+            "points": 11.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -338,7 +338,7 @@
           {
             "name": "Garrett Wilson",
             "slot": "BE",
-            "points": 0.0,
+            "points": 2.7,
             "projected": 12.53,
             "pro_team": "NYJ"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 48.1,
-        "projected": 132.8,
+        "projected": 132.36,
         "starters": [
           {
             "name": "Caleb Williams",
