@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 20:30 UTC",
+  "updated_utc": "2026-12-27 20:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 70.48,
-        "projected": 125.26,
+        "score": 70.78,
+        "projected": 123.26,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -54,7 +54,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "FLX",
-            "points": 9.7,
+            "points": 10.0,
             "projected": 14.11,
             "pro_team": "LAC"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 69.1,
-        "projected": 140.51,
+        "projected": 139.58,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 59.6,
-        "projected": 142.19,
+        "score": 60.4,
+        "projected": 141.8,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 17.7,
+            "points": 18.5,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 51.0,
-        "projected": 126.41,
+        "projected": 125.86,
         "starters": [
           {
             "name": "Caleb Williams",
