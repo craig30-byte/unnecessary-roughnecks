@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 23:20 UTC",
+  "updated_utc": "2026-12-27 23:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 87.08,
-        "projected": 109.87,
+        "projected": 108.57,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -126,7 +126,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 5.18,
+            "points": 4.94,
             "projected": 20.79,
             "pro_team": "TEN"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 111.1,
-        "projected": 140.72,
+        "score": 114.6,
+        "projected": 141.49,
         "starters": [
           {
             "name": "Jared Goff",
@@ -169,7 +169,7 @@
           {
             "name": "Elic Ayomanor",
             "slot": "WR",
-            "points": 3.7,
+            "points": 7.2,
             "projected": 11.96,
             "pro_team": "TEN"
           },
@@ -260,13 +260,13 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 74.38,
-        "projected": 128.36,
+        "score": 78.66,
+        "projected": 131.49,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 4.08,
+            "points": 5.16,
             "projected": 19.2,
             "pro_team": "SF"
           },
@@ -301,7 +301,7 @@
           {
             "name": "George Kittle",
             "slot": "TE",
-            "points": 1.5,
+            "points": 4.7,
             "projected": 13.1,
             "pro_team": "SF"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 83.8,
-        "projected": 127.62,
+        "projected": 125.85,
         "starters": [
           {
             "name": "Caleb Williams",
