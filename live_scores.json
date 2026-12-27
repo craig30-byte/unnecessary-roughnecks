@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 18:40 UTC",
+  "updated_utc": "2026-12-27 18:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 43.68,
-        "projected": 125.79,
+        "score": 44.18,
+        "projected": 122.35,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -26,7 +26,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": -1.4,
+            "points": -0.9,
             "projected": 18.91,
             "pro_team": "CAR"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 57.2,
-        "projected": 141.84,
+        "score": 59.2,
+        "projected": 140.07,
         "starters": [
           {
             "name": "Jared Goff",
@@ -190,7 +190,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 11.0,
+            "points": 13.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 39.8,
-        "projected": 135.61,
+        "score": 42.1,
+        "projected": 134.91,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 3.9,
+            "points": 4.2,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -315,7 +315,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 11.0,
+            "points": 13.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -380,7 +380,7 @@
           {
             "name": "Ollie Gordon II",
             "slot": "BE",
-            "points": 3.6,
+            "points": 12.1,
             "projected": 13.28,
             "pro_team": "MIA"
           }
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 48.1,
-        "projected": 132.36,
+        "score": 48.4,
+        "projected": 131.39,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -409,7 +409,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "RB",
-            "points": 2.5,
+            "points": 2.8,
             "projected": 14.92,
             "pro_team": "NO"
           },
