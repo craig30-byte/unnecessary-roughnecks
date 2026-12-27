@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 22:00 UTC",
+  "updated_utc": "2026-12-27 22:10 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 79.08,
-        "projected": 115.01,
+        "projected": 112.87,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -105,7 +105,7 @@
           {
             "name": "Travis Kelce",
             "slot": "BE",
-            "points": 2.2,
+            "points": 5.1,
             "projected": 12.0,
             "pro_team": "KC"
           },
@@ -126,7 +126,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 0.76,
+            "points": 1.56,
             "projected": 20.79,
             "pro_team": "TEN"
           }
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 102.9,
-        "projected": 150.63,
+        "projected": 146.59,
         "starters": [
           {
             "name": "Jared Goff",
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 71.1,
-        "projected": 140.08,
+        "projected": 138.05,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -352,7 +352,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 0.76,
+            "points": 2.16,
             "projected": 14.95,
             "pro_team": "KC"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 70.9,
-        "projected": 130.9,
+        "score": 71.4,
+        "projected": 128.58,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 1.3,
+            "points": 1.8,
             "projected": 19.52,
             "pro_team": "KC"
           },
