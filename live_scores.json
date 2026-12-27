@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 21:30 UTC",
+  "updated_utc": "2026-12-27 21:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 72.08,
-        "projected": 113.82,
+        "score": 77.08,
+        "projected": 116.73,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -19,7 +19,7 @@
           {
             "name": "Christian McCaffrey",
             "slot": "RB",
-            "points": 0.3,
+            "points": 2.3,
             "projected": 19.59,
             "pro_team": "SF"
           },
@@ -68,7 +68,7 @@
           {
             "name": "Matt Gay",
             "slot": "K",
-            "points": -1.0,
+            "points": 2.0,
             "projected": 10.78,
             "pro_team": "LV"
           }
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 85.3,
-        "projected": 140.78,
+        "projected": 139.74,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,13 +260,13 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 71.7,
-        "projected": 147.4,
+        "score": 72.58,
+        "projected": 145.22,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 1.4,
+            "points": 2.28,
             "projected": 19.2,
             "pro_team": "SF"
           },
@@ -352,7 +352,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 0.0,
+            "points": 0.12,
             "projected": 14.95,
             "pro_team": "KC"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 58.5,
-        "projected": 125.6,
+        "score": 58.6,
+        "projected": 123.44,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -402,7 +402,7 @@
           {
             "name": "Kenneth Walker III",
             "slot": "RB",
-            "points": 0.0,
+            "points": 0.1,
             "projected": 19.52,
             "pro_team": "KC"
           },
