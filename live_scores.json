@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 20:20 UTC",
+  "updated_utc": "2026-12-27 20:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 68.18,
-        "projected": 125.81,
+        "score": 70.48,
+        "projected": 125.26,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -26,7 +26,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 14.2,
+            "points": 16.5,
             "projected": 18.91,
             "pro_team": "CAR"
           },
@@ -84,7 +84,7 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.4,
+            "points": 4.8,
             "projected": 12.23,
             "pro_team": "CLE"
           },
@@ -98,7 +98,7 @@
           {
             "name": "DK Metcalf",
             "slot": "BE",
-            "points": 4.3,
+            "points": 6.3,
             "projected": 10.72,
             "pro_team": "PIT"
           },
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 68.1,
-        "projected": 142.14,
+        "score": 69.1,
+        "projected": 140.51,
         "starters": [
           {
             "name": "Jared Goff",
@@ -190,7 +190,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 10.0,
+            "points": 11.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -220,7 +220,7 @@
           {
             "name": "Emeka Egbuka",
             "slot": "BE",
-            "points": 23.0,
+            "points": 22.9,
             "projected": 9.91,
             "pro_team": "TB"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 58.5,
-        "projected": 143.1,
+        "score": 59.6,
+        "projected": 142.19,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 17.6,
+            "points": 17.7,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -315,7 +315,7 @@
           {
             "name": "Saints D/ST",
             "slot": "D/ST",
-            "points": 10.0,
+            "points": 11.0,
             "projected": 7.74,
             "pro_team": "NO"
           },
@@ -373,14 +373,14 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.4,
+            "points": 4.8,
             "projected": 12.23,
             "pro_team": "CLE"
           },
           {
             "name": "Ollie Gordon II",
             "slot": "BE",
-            "points": 12.9,
+            "points": 15.6,
             "projected": 13.28,
             "pro_team": "MIA"
           }
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 51.0,
-        "projected": 127.27,
+        "projected": 126.41,
         "starters": [
           {
             "name": "Caleb Williams",
