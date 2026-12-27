@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 19:40 UTC",
+  "updated_utc": "2026-12-27 19:50 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 58.78,
-        "projected": 127.48,
+        "score": 59.28,
+        "projected": 125.98,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -26,7 +26,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 8.4,
+            "points": 8.8,
             "projected": 18.91,
             "pro_team": "CAR"
           },
@@ -54,7 +54,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "FLX",
-            "points": 6.1,
+            "points": 6.2,
             "projected": 14.11,
             "pro_team": "LAC"
           },
@@ -84,7 +84,7 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.0,
+            "points": 4.2,
             "projected": 12.23,
             "pro_team": "CLE"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 63.0,
-        "projected": 143.07,
+        "projected": 141.83,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 53.4,
-        "projected": 145.12,
+        "score": 54.2,
+        "projected": 144.5,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 15.5,
+            "points": 16.3,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -373,14 +373,14 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.0,
+            "points": 4.2,
             "projected": 12.23,
             "pro_team": "CLE"
           },
           {
             "name": "Ollie Gordon II",
             "slot": "BE",
-            "points": 12.4,
+            "points": 12.1,
             "projected": 13.28,
             "pro_team": "MIA"
           }
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 50.1,
-        "projected": 129.56,
+        "projected": 129.29,
         "starters": [
           {
             "name": "Caleb Williams",
