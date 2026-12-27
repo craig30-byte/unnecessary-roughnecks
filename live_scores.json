@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 20:50 UTC",
+  "updated_utc": "2026-12-27 21:00 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 70.68,
-        "projected": 119.76,
+        "score": 72.38,
+        "projected": 119.32,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -26,7 +26,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 16.5,
+            "points": 17.3,
             "projected": 18.91,
             "pro_team": "CAR"
           },
@@ -54,7 +54,7 @@
           {
             "name": "Omarion Hampton",
             "slot": "FLX",
-            "points": 9.9,
+            "points": 10.8,
             "projected": 14.11,
             "pro_team": "LAC"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 74.1,
-        "projected": 140.42,
+        "projected": 139.63,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 68.1,
-        "projected": 146.0,
+        "score": 68.3,
+        "projected": 145.63,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 21.2,
+            "points": 21.4,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 51.1,
-        "projected": 125.26,
+        "score": 52.3,
+        "projected": 125.21,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -409,7 +409,7 @@
           {
             "name": "Travis Etienne Jr.",
             "slot": "RB",
-            "points": 5.5,
+            "points": 6.7,
             "projected": 14.92,
             "pro_team": "NO"
           },
