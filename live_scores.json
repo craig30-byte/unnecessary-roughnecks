@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 21:13 UTC",
+  "updated_utc": "2026-12-27 21:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 71.78,
-        "projected": 115.78,
+        "projected": 115.61,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -84,7 +84,7 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.8,
+            "points": 5.0,
             "projected": 12.23,
             "pro_team": "CLE"
           },
@@ -126,7 +126,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 0.0,
+            "points": 0.16,
             "projected": 20.79,
             "pro_team": "TEN"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 79.3,
-        "projected": 141.24,
+        "score": 83.2,
+        "projected": 144.37,
         "starters": [
           {
             "name": "Jared Goff",
@@ -148,7 +148,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "RB",
-            "points": 2.8,
+            "points": 5.3,
             "projected": 18.98,
             "pro_team": "LV"
           },
@@ -169,7 +169,7 @@
           {
             "name": "Elic Ayomanor",
             "slot": "WR",
-            "points": 0.0,
+            "points": 1.4,
             "projected": 11.96,
             "pro_team": "TEN"
           },
@@ -234,7 +234,7 @@
           {
             "name": "Denzel Boston",
             "slot": "BE",
-            "points": 16.9,
+            "points": 18.9,
             "projected": 11.58,
             "pro_team": "CLE"
           },
@@ -373,7 +373,7 @@
           {
             "name": "Quinshon Judkins",
             "slot": "BE",
-            "points": 4.8,
+            "points": 5.0,
             "projected": 12.23,
             "pro_team": "CLE"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 55.1,
-        "projected": 125.56,
+        "score": 57.6,
+        "projected": 127.76,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -437,7 +437,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 2.8,
+            "points": 5.3,
             "projected": 18.98,
             "pro_team": "LV"
           },
