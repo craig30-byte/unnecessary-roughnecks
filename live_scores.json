@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 17:10 UTC",
+  "updated_utc": "2026-12-27 17:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 42.7,
-        "projected": 149.38,
+        "projected": 145.99,
         "starters": [
           {
             "name": "Jared Goff",
@@ -167,11 +167,11 @@
             "pro_team": "SEA"
           },
           {
-            "name": "Amon-Ra St. Brown",
+            "name": "Elic Ayomanor",
             "slot": "WR",
             "points": 0,
-            "projected": 15.36,
-            "pro_team": "DET"
+            "projected": 11.96,
+            "pro_team": "TEN"
           },
           {
             "name": "Brock Bowers",
@@ -203,6 +203,13 @@
           }
         ],
         "bench": [
+          {
+            "name": "Amon-Ra St. Brown",
+            "slot": "BE",
+            "points": 0,
+            "projected": 15.36,
+            "pro_team": "DET"
+          },
           {
             "name": "Cam Skattebo",
             "slot": "BE",
@@ -244,13 +251,6 @@
             "points": 27.1,
             "projected": 12.71,
             "pro_team": "DEN"
-          },
-          {
-            "name": "Elic Ayomanor",
-            "slot": "BE",
-            "points": 0,
-            "projected": 11.96,
-            "pro_team": "TEN"
           }
         ],
         "division": "Powder River"
