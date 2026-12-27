@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 21:00 UTC",
+  "updated_utc": "2026-12-27 21:10 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 72.38,
-        "projected": 119.32,
+        "score": 72.78,
+        "projected": 117.11,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -26,7 +26,7 @@
           {
             "name": "Chuba Hubbard",
             "slot": "RB",
-            "points": 17.3,
+            "points": 17.7,
             "projected": 18.91,
             "pro_team": "CAR"
           },
@@ -68,7 +68,7 @@
           {
             "name": "Matt Gay",
             "slot": "K",
-            "points": 0,
+            "points": 0.0,
             "projected": 10.78,
             "pro_team": "LV"
           }
@@ -126,7 +126,7 @@
           {
             "name": "Cam Ward",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 20.79,
             "pro_team": "TEN"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 74.1,
-        "projected": 139.63,
+        "score": 78.0,
+        "projected": 141.01,
         "starters": [
           {
             "name": "Jared Goff",
@@ -148,7 +148,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "RB",
-            "points": 0,
+            "points": 1.5,
             "projected": 18.98,
             "pro_team": "LV"
           },
@@ -169,14 +169,14 @@
           {
             "name": "Elic Ayomanor",
             "slot": "WR",
-            "points": 0,
+            "points": 0.0,
             "projected": 11.96,
             "pro_team": "TEN"
           },
           {
             "name": "Brock Bowers",
             "slot": "TE",
-            "points": 0,
+            "points": 2.4,
             "projected": 17.37,
             "pro_team": "LV"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 68.3,
-        "projected": 145.63,
+        "score": 68.8,
+        "projected": 145.86,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -280,7 +280,7 @@
           {
             "name": "Sean Tucker",
             "slot": "RB",
-            "points": 21.4,
+            "points": 21.9,
             "projected": 17.94,
             "pro_team": "TB"
           },
@@ -366,7 +366,7 @@
           {
             "name": "Carnell Tate",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 0.0,
             "pro_team": "TEN"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 52.3,
-        "projected": 125.21,
+        "score": 53.8,
+        "projected": 124.85,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -437,7 +437,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 0,
+            "points": 1.5,
             "projected": 18.98,
             "pro_team": "LV"
           },
