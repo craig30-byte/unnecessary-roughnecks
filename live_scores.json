@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-27 21:10 UTC",
+  "updated_utc": "2026-12-27 21:13 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 72.78,
-        "projected": 117.11,
+        "score": 71.78,
+        "projected": 115.78,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -68,7 +68,7 @@
           {
             "name": "Matt Gay",
             "slot": "K",
-            "points": 0.0,
+            "points": -1.0,
             "projected": 10.78,
             "pro_team": "LV"
           }
@@ -135,8 +135,8 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 78.0,
-        "projected": 141.01,
+        "score": 79.3,
+        "projected": 141.24,
         "starters": [
           {
             "name": "Jared Goff",
@@ -148,7 +148,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "RB",
-            "points": 1.5,
+            "points": 2.8,
             "projected": 18.98,
             "pro_team": "LV"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 53.8,
-        "projected": 124.85,
+        "score": 55.1,
+        "projected": 125.56,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -437,7 +437,7 @@
           {
             "name": "Ashton Jeanty",
             "slot": "FLX",
-            "points": 1.5,
+            "points": 2.8,
             "projected": 18.98,
             "pro_team": "LV"
           },
