@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-28 01:20 UTC",
+  "updated_utc": "2026-12-28 01:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 92.48,
-        "projected": 106.98,
+        "projected": 106.31,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -33,7 +33,7 @@
           {
             "name": "George Pickens",
             "slot": "WR",
-            "points": 0,
+            "points": 0.0,
             "projected": 14.5,
             "pro_team": "DAL"
           },
@@ -119,7 +119,7 @@
           {
             "name": "Jakobi Meyers",
             "slot": "BE",
-            "points": 0,
+            "points": 2.9,
             "projected": 11.54,
             "pro_team": "JAX"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 76.14,
-        "projected": 120.9,
+        "score": 76.74,
+        "projected": 120.65,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -308,7 +308,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "FLX",
-            "points": 0,
+            "points": 0.6,
             "projected": 18.24,
             "pro_team": "JAX"
           },
@@ -345,7 +345,7 @@
           {
             "name": "Brandon Aubrey",
             "slot": "BE",
-            "points": 0,
+            "points": 0.0,
             "projected": 8.44,
             "pro_team": "DAL"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 95.1,
-        "projected": 128.6,
+        "projected": 127.69,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -423,7 +423,7 @@
           {
             "name": "CeeDee Lamb",
             "slot": "WR",
-            "points": 0,
+            "points": 0.0,
             "projected": 19.61,
             "pro_team": "DAL"
           },
