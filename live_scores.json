@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-28 00:10 UTC",
+  "updated_utc": "2026-12-28 00:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 92.48,
-        "projected": 107.83,
+        "projected": 106.98,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -260,13 +260,13 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 78.14,
-        "projected": 124.29,
+        "score": 76.14,
+        "projected": 120.9,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 4.64,
+            "points": 2.64,
             "projected": 19.2,
             "pro_team": "SF"
           },
@@ -352,7 +352,7 @@
           {
             "name": "Patrick Mahomes",
             "slot": "BE",
-            "points": 14.14,
+            "points": 13.84,
             "projected": 14.95,
             "pro_team": "KC"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 95.1,
-        "projected": 129.44,
+        "projected": 128.6,
         "starters": [
           {
             "name": "Caleb Williams",
