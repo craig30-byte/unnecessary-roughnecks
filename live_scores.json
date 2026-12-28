@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-28 01:30 UTC",
+  "updated_utc": "2026-12-28 01:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
         "score": 92.48,
-        "projected": 106.31,
+        "projected": 105.87,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 76.74,
-        "projected": 120.65,
+        "score": 84.54,
+        "projected": 127.9,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -308,7 +308,7 @@
           {
             "name": "Bhayshul Tuten",
             "slot": "FLX",
-            "points": 0.6,
+            "points": 8.4,
             "projected": 18.24,
             "pro_team": "JAX"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 95.1,
-        "projected": 127.69,
+        "score": 96.9,
+        "projected": 128.9,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -423,7 +423,7 @@
           {
             "name": "CeeDee Lamb",
             "slot": "WR",
-            "points": 0.0,
+            "points": 1.8,
             "projected": 19.61,
             "pro_team": "DAL"
           },
