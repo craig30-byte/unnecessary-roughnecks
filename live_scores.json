@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-28 00:00 UTC",
+  "updated_utc": "2026-12-28 00:10 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 88.98,
-        "projected": 104.76,
+        "score": 92.48,
+        "projected": 107.83,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -19,7 +19,7 @@
           {
             "name": "Christian McCaffrey",
             "slot": "RB",
-            "points": 6.2,
+            "points": 9.7,
             "projected": 19.59,
             "pro_team": "SF"
           },
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 126.0,
-        "projected": 144.07,
+        "projected": 143.55,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,13 +260,13 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 77.3,
-        "projected": 123.96,
+        "score": 78.14,
+        "projected": 124.29,
         "starters": [
           {
             "name": "Brock Purdy",
             "slot": "QB",
-            "points": 3.8,
+            "points": 4.64,
             "projected": 19.2,
             "pro_team": "SF"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 95.1,
-        "projected": 129.95,
+        "projected": 129.44,
         "starters": [
           {
             "name": "Caleb Williams",
