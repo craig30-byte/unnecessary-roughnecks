@@ -1,13 +1,13 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-28 04:30 UTC",
+  "updated_utc": "2026-12-28 04:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
       "left": {
         "name": "Jessica's Scary Team",
-        "score": 120.68,
-        "projected": 121.28,
+        "score": 123.78,
+        "projected": 123.78,
         "starters": [
           {
             "name": "Joe Burrow",
@@ -33,7 +33,7 @@
           {
             "name": "George Pickens",
             "slot": "WR",
-            "points": 28.2,
+            "points": 31.3,
             "projected": 14.5,
             "pro_team": "DAL"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 87.64,
-        "projected": 114.91,
+        "projected": 114.15,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 106.3,
-        "projected": 121.0,
+        "projected": 120.19,
         "starters": [
           {
             "name": "Caleb Williams",
