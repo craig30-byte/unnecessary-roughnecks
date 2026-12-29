@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-29 02:20 UTC",
+  "updated_utc": "2026-12-29 02:30 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 134.56,
-        "projected": 145.18,
+        "score": 136.36,
+        "projected": 145.72,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
-            "points": 8.56,
+            "points": 10.36,
             "projected": 17.55,
             "pro_team": "DET"
           },
@@ -206,7 +206,7 @@
           {
             "name": "Amon-Ra St. Brown",
             "slot": "BE",
-            "points": 6.0,
+            "points": 10.0,
             "projected": 15.36,
             "pro_team": "DET"
           },
@@ -227,7 +227,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "BE",
-            "points": 4.0,
+            "points": 5.2,
             "projected": 13.89,
             "pro_team": "NYG"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 99.54,
-        "projected": 115.58,
+        "score": 100.34,
+        "projected": 114.48,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -273,7 +273,7 @@
           {
             "name": "Jahmyr Gibbs",
             "slot": "RB",
-            "points": 11.9,
+            "points": 12.7,
             "projected": 26.51,
             "pro_team": "DET"
           },
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 110.3,
-        "projected": 118.7,
+        "score": 111.5,
+        "projected": 118.91,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -430,7 +430,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "TE",
-            "points": 4.0,
+            "points": 5.2,
             "projected": 13.89,
             "pro_team": "NYG"
           },
