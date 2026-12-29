@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-29 03:10 UTC",
+  "updated_utc": "2026-12-29 03:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -135,13 +135,13 @@
       },
       "right": {
         "name": "Ledger Legends",
-        "score": 136.68,
-        "projected": 144.08,
+        "score": 137.36,
+        "projected": 143.14,
         "starters": [
           {
             "name": "Jared Goff",
             "slot": "QB",
-            "points": 10.68,
+            "points": 11.36,
             "projected": 17.55,
             "pro_team": "DET"
           },
@@ -213,7 +213,7 @@
           {
             "name": "Cam Skattebo",
             "slot": "BE",
-            "points": 2.5,
+            "points": 2.8,
             "projected": 10.04,
             "pro_team": "NYG"
           },
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 110.64,
-        "projected": 121.82,
+        "score": 110.84,
+        "projected": 119.57,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -273,7 +273,7 @@
           {
             "name": "Jahmyr Gibbs",
             "slot": "RB",
-            "points": 23.0,
+            "points": 23.2,
             "projected": 26.51,
             "pro_team": "DET"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 111.5,
-        "projected": 117.36,
+        "projected": 116.07,
         "starters": [
           {
             "name": "Caleb Williams",
