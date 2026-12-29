@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-29 04:10 UTC",
+  "updated_utc": "2026-12-29 04:20 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 139.0,
-        "projected": 139.49,
+        "projected": 139.07,
         "starters": [
           {
             "name": "Jared Goff",
@@ -227,7 +227,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "BE",
-            "points": 16.2,
+            "points": 22.6,
             "projected": 13.89,
             "pro_team": "NYG"
           },
@@ -261,7 +261,7 @@
       "left": {
         "name": "Dylan's Team",
         "score": 112.04,
-        "projected": 112.78,
+        "projected": 112.15,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -389,8 +389,8 @@
       },
       "right": {
         "name": "Golden Eagles",
-        "score": 122.5,
-        "projected": 122.89,
+        "score": 128.9,
+        "projected": 128.96,
         "starters": [
           {
             "name": "Caleb Williams",
@@ -430,7 +430,7 @@
           {
             "name": "Isaiah Likely",
             "slot": "TE",
-            "points": 16.2,
+            "points": 22.6,
             "projected": 13.89,
             "pro_team": "NYG"
           },
