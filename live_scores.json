@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updated_utc": "2026-12-29 02:30 UTC",
+  "updated_utc": "2026-12-29 02:40 UTC",
   "matchups": [
     {
       "id": "CHAMP",
@@ -136,7 +136,7 @@
       "right": {
         "name": "Ledger Legends",
         "score": 136.36,
-        "projected": 145.72,
+        "projected": 145.14,
         "starters": [
           {
             "name": "Jared Goff",
@@ -260,8 +260,8 @@
       "id": "3RD",
       "left": {
         "name": "Dylan's Team",
-        "score": 100.34,
-        "projected": 114.48,
+        "score": 108.34,
+        "projected": 121.61,
         "starters": [
           {
             "name": "Brock Purdy",
@@ -273,7 +273,7 @@
           {
             "name": "Jahmyr Gibbs",
             "slot": "RB",
-            "points": 12.7,
+            "points": 20.7,
             "projected": 26.51,
             "pro_team": "DET"
           },
@@ -390,7 +390,7 @@
       "right": {
         "name": "Golden Eagles",
         "score": 111.5,
-        "projected": 118.91,
+        "projected": 118.45,
         "starters": [
           {
             "name": "Caleb Williams",
